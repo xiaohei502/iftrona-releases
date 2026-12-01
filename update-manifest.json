@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:32:41+01:00",
+  "generated_at": "2026-12-01T23:39:25+01:00",
   "channels": {
     "stable": {
       "enabled": true,
@@ -10369,6 +10369,1871 @@
           },
           "platform": "windows"
         }
+      },
+      "content_update": {
+        "enabled": true,
+        "version": "1.8.0.1",
+        "title": "1.8 热修复：小头像、立绘与世界地图",
+        "message": "补上按章下载时缺少的角色对白小头像与部分立绘，以及世界页的地图。下载后重启游戏即可生效。\n",
+        "release_page": "https://github.com/xiaohei502/iftrona-releases/releases/tag/v1.8.0.1",
+        "platforms": {
+          "android": {
+            "kind": "content_patch",
+            "schema_version": 2,
+            "base_id": "iftrona-1.8-20261130",
+            "version": "1.8.0.1",
+            "platform": "android",
+            "engine_version": "4.7.2",
+            "compression": "deflate",
+            "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.0.1/Iftrona_content_1.8.0.1_Android.zip",
+            "file_name": "Iftrona_content_1.8.0.1_Android.zip",
+            "size": 48278815,
+            "sha256": "c6e9ad142b71a0e6ee8ed424d805bd7882aff8cb24f965f2a34017092172bace",
+            "runtime_size": 48394637,
+            "runtime_sha256": "340c022dec415e5bed23b13cfd00f8285d2c5d264632d7dd4bc06974634af4cb",
+            "entries": [
+              {
+                "path": ".godot/imported/bandit_leader_v2.png-aa41d40bc3bfbe18f131c5e010ee3620-hf1.ctex",
+                "size": 1065974,
+                "sha256": "b63173e591f2b095fbc4238c20a77e759d1137b09eebf50a600942a0af2bc934"
+              },
+              {
+                "path": ".godot/imported/concerned.png-9bbc02515b5ac7e50e25dffcccdae6e9-hf1.ctex",
+                "size": 1321470,
+                "sha256": "6b1d20497f1fae891b8943f337314478fdf0c7122dac854d1d5a901fd21989f4"
+              },
+              {
+                "path": ".godot/imported/fur_before_boots.png-4efd57428930179aac5adce0aa242712-hf1.ctex",
+                "size": 615664,
+                "sha256": "4a0dcdd04a96e44f855670491b60a6b45efff9c8694f2467558d0e002336d12b"
+              },
+              {
+                "path": ".godot/imported/fur_before_boots_questioning.png-c335b51c683251abfaf26a1789990d39-hf1.ctex",
+                "size": 616280,
+                "sha256": "9dd9a88e70f71f9cc31498445f8e5cf5d606464bade6c211e5a9a369f25dc8b6"
+              },
+              {
+                "path": ".godot/imported/injured_crutches.png-0898882f0dc0929f4170422bfa38709c-hf1.ctex",
+                "size": 1200528,
+                "sha256": "fa1ee09231d3c9371b5b13d3fdaa4e31a2b88f0aec88a23fc61b9acbd11b18e5"
+              },
+              {
+                "path": ".godot/imported/keldral_model_donut.jpg-bc183ee2417d23b95423ca628403ea99-hf1.ctex",
+                "size": 314660,
+                "sha256": "93625e377b050972b62fc4f5bfc7d1bb7400080af302db805c562bcb879c6570"
+              },
+              {
+                "path": ".godot/imported/keldral_model_egg_section.jpg-2acc3ae94652638b01ce1f90aa107e09-hf1.ctex",
+                "size": 325728,
+                "sha256": "2facae1cd5645b0e35465a925bb1dd6031ed8badd81d6a0dbfa02fa5105b0eb8"
+              },
+              {
+                "path": ".godot/imported/keldral_model_sketch.jpg-a56b6d88f9a3a29005d4d1d02358c5ff-hf1.ctex",
+                "size": 746660,
+                "sha256": "e199caa6d6eabba5ece643cf69f7810f13dafc222b4dcdc59925faa2406a15a9"
+              },
+              {
+                "path": ".godot/imported/keldral_region_sketch.jpg-9420f6fd98f416b2208fc3cff07db31c-hf1.ctex",
+                "size": 297032,
+                "sha256": "333d68f4bf7fd8ffcc470726eae4604747b1ac246bc39875670eb9a032752acd"
+              },
+              {
+                "path": ".godot/imported/keldral_world_map.png-5f1f90d14d28e15db7dec75a5df7b8cd-hf1.ctex",
+                "size": 32712,
+                "sha256": "98c90be08216634a19a2286d4a23e388f6bbc7d52b52660d295aefb2f9804d08"
+              },
+              {
+                "path": ".godot/imported/normal.png-031cb05913683333d4f811b19f33fb77-hf1.ctex",
+                "size": 164610,
+                "sha256": "2fe63472cde4a79130ccb79abdad3a565d9533f0b8010fe208698a1c4b6495d1"
+              },
+              {
+                "path": ".godot/imported/normal.png-12ae72b5a67abae29e1c340c971af014-hf1.ctex",
+                "size": 148410,
+                "sha256": "d9010d1736cadb4dc46b0661e635dfd047627007ef11adadd63a76823f8ba8be"
+              },
+              {
+                "path": ".godot/imported/normal.png-1685872f9a7d1c9964a9f0826313fec8-hf1.ctex",
+                "size": 156444,
+                "sha256": "f1fd1b00a1811353111e65c2d84969ff7b8680f53f01c88d582c69122bd0326c"
+              },
+              {
+                "path": ".godot/imported/normal.png-19ca0b4c7f9844bc1bec637d17d1d6c9-hf1.ctex",
+                "size": 628780,
+                "sha256": "407b51488672c5e5b1109b9b19ab986a01c0f2cb70578255b91ebacc0ac2d20c"
+              },
+              {
+                "path": ".godot/imported/normal.png-1cfa9c303741ccb0080d246dcb71325e-hf1.ctex",
+                "size": 636772,
+                "sha256": "7bacfac2ae3cad944701d5480c966df02736bd40e8b8519db40a4d1ad131a83d"
+              },
+              {
+                "path": ".godot/imported/normal.png-1f0909b1870c232ef55d289dbe1093a3-hf1.ctex",
+                "size": 175718,
+                "sha256": "f33da7ae155c2cbb5571ec73db25aa8a5b4b3dc01e0de159b92508379b2eea75"
+              },
+              {
+                "path": ".godot/imported/normal.png-1faf699e345b4f40ca3c031e903a7648-hf1.ctex",
+                "size": 164438,
+                "sha256": "bebd8f0552920b703027075bdbc68f3f27ca55276cd0c3fbf00d41d8cd48da2b"
+              },
+              {
+                "path": ".godot/imported/normal.png-225d68734f214dc42a2caeabf45bf256-hf1.ctex",
+                "size": 149784,
+                "sha256": "a3918e47176d8d8e0f3dfb94eb03bd2745e447a4920e22ebb9da0bb65f76b232"
+              },
+              {
+                "path": ".godot/imported/normal.png-2590aa21f3cd93bc5477efef337032bc-hf1.ctex",
+                "size": 1037536,
+                "sha256": "080bd3d565a8a34a8a0489018b0e11d666b29aad2b52fc082b5c8abafb4366fb"
+              },
+              {
+                "path": ".godot/imported/normal.png-273fbe9f0efb1b953529f62874462304-hf1.ctex",
+                "size": 175830,
+                "sha256": "dd2b218bacc2ed285ed8833a2495f6cd5aa0fce3301d2cbadfa5f538089be67e"
+              },
+              {
+                "path": ".godot/imported/normal.png-28618263598edfffb39e4d79d89a28fa-hf1.ctex",
+                "size": 166138,
+                "sha256": "e1e1b1c391cf69e87a2894ab55f09346e53863cab23fcfc8a52acb5c2ff4c1ca"
+              },
+              {
+                "path": ".godot/imported/normal.png-29321e1d0c608bab1c062db2839340fa-hf1.ctex",
+                "size": 769040,
+                "sha256": "d33b1de1bf52d1e2d7dbc5b793d53f52f01ea508bef6b74794cc3d432a4a9074"
+              },
+              {
+                "path": ".godot/imported/normal.png-2a643234fcc4998a660d0d7804ba7dd5-hf1.ctex",
+                "size": 492180,
+                "sha256": "aa96c65e40693a6ef5418b72092b4e9a14f6351b1c6833ea12a8b7b1c5fe6321"
+              },
+              {
+                "path": ".godot/imported/normal.png-2b896be0cb756f1598beeef9354a6a95-hf1.ctex",
+                "size": 163624,
+                "sha256": "14e08a06e590123b00dec67299fe33e54b7775c17f7b1cb95e4dc934570cbf55"
+              },
+              {
+                "path": ".godot/imported/normal.png-3d6d22c96d1a70d426c2eab8ac5e79cd-hf1.ctex",
+                "size": 168816,
+                "sha256": "884e79940497d689f00fcbf0225d8e5b0c380d7980aaccde6813d461574afc84"
+              },
+              {
+                "path": ".godot/imported/normal.png-3fb63b18043fdbff147a57847a746f24-hf1.ctex",
+                "size": 158582,
+                "sha256": "dedad9e5394bea66374827362da449a7fdf79427607bfea0b204b45e1e031886"
+              },
+              {
+                "path": ".godot/imported/normal.png-40a9988bb4c83845d007823087a67b87-hf1.ctex",
+                "size": 172084,
+                "sha256": "53b26bf9f259824871fbca2a4919bc0218bb3015944d29bf68f2bce13eb9b012"
+              },
+              {
+                "path": ".godot/imported/normal.png-42810e512218cd45b74df30170dc917e-hf1.ctex",
+                "size": 1024692,
+                "sha256": "c90c9ff9d6d675d1d94d75984a2b14bc69ec73188a130000a963dc17bc72f1da"
+              },
+              {
+                "path": ".godot/imported/normal.png-46730c7e06d2f84a22703a4fece0247a-hf1.ctex",
+                "size": 146746,
+                "sha256": "b8c0c0f4c942863c8c04d9c33e3cd99a45ec79520551a4ed2fc41b7d5cc614f1"
+              },
+              {
+                "path": ".godot/imported/normal.png-4b8b381b1284edd40963e67b2cc06437-hf1.ctex",
+                "size": 800150,
+                "sha256": "91a7142ab2c0dd65986f6e8a4b1895a91094c7364d5609f35d5508bbb710938e"
+              },
+              {
+                "path": ".godot/imported/normal.png-509f1fadb2f8ca6bd3c5b9d9f8ddaa66-hf1.ctex",
+                "size": 630734,
+                "sha256": "1684aafd05a957628541b962529232ada9595ab036d3201aed7fe9dbb9bc4cb4"
+              },
+              {
+                "path": ".godot/imported/normal.png-5427bb4b6dde383a9a7194f6b6333fa4-hf1.ctex",
+                "size": 175752,
+                "sha256": "6f34a70311af4fca703fc5926d5e7347b24a30caf4d0d59f2acef3974ffa7860"
+              },
+              {
+                "path": ".godot/imported/normal.png-5447a9a8b2a1b5acaf42cf8b2559cdb0-hf1.ctex",
+                "size": 180298,
+                "sha256": "4688c0a5fc1b05eb39cd3433edf67accefa8cab927836de3941cbfd5349d256a"
+              },
+              {
+                "path": ".godot/imported/normal.png-5c7d1fc54880e9fc3d4005f2b719e1ff-hf1.ctex",
+                "size": 812994,
+                "sha256": "50e173ae135422ff307dc883de9f80f8e9ea3508bd9f221ba5f3f0e3edab5a74"
+              },
+              {
+                "path": ".godot/imported/normal.png-5de480f4bd577ca2f37bdf805d4831e5-hf1.ctex",
+                "size": 160728,
+                "sha256": "4bac569b52e00d624441f3e5a221e40b077092b8b5aeecbd09b17e87259f2504"
+              },
+              {
+                "path": ".godot/imported/normal.png-601f4bdf63fc69c2cdcbe67055f1c187-hf1.ctex",
+                "size": 215490,
+                "sha256": "331afc3124d8b7570e5fc75fc29f20a0fd52b5f847b26c7df29a4d28d2770131"
+              },
+              {
+                "path": ".godot/imported/normal.png-68694b27799a7eab48d24f0fb48a887b-hf1.ctex",
+                "size": 708692,
+                "sha256": "0e33f5506401353e4ab302919997031c4effa8366af049b2b6ce21199f7b3c63"
+              },
+              {
+                "path": ".godot/imported/normal.png-6a47a7526545e13a7e6a8032cef820e5-hf1.ctex",
+                "size": 649702,
+                "sha256": "acb86b79e4099cd070d06ea66c50813b33ffe7eec712556ff300b8ea76045488"
+              },
+              {
+                "path": ".godot/imported/normal.png-6d7961fc0c5056f98929f400497434d6-hf1.ctex",
+                "size": 157934,
+                "sha256": "79095536aa31cc9c5980b3ab9153a8c79080a776c98d48de2477cac2fcc8a79f"
+              },
+              {
+                "path": ".godot/imported/normal.png-6f50cacfba1832cf501081aa88fbca79-hf1.ctex",
+                "size": 1042164,
+                "sha256": "4ae94487504d9bbe9d53ad40a0bd2c60548196214aed62b7e1a1e64b9966d349"
+              },
+              {
+                "path": ".godot/imported/normal.png-6f9b9e123b2c994eb97d6520f92dc4a8-hf1.ctex",
+                "size": 516666,
+                "sha256": "515b5ffe55f6d9aef158f2f632b0b65f606b9c052fa3a3193b28c0e2815aac3d"
+              },
+              {
+                "path": ".godot/imported/normal.png-72df8753bde54232b478fcc7ea8b6448-hf1.ctex",
+                "size": 185778,
+                "sha256": "c27539c375dd45ad1666d8b9563bd489fdb4586ed065d90a276a0c7932d1f9cc"
+              },
+              {
+                "path": ".godot/imported/normal.png-77b2001be3f8ad64c2c771fb8fb5f2bc-hf1.ctex",
+                "size": 433004,
+                "sha256": "1f21f2ab71b382f724053d987011caf9ff7a77be469c1435cfc3f625082870fc"
+              },
+              {
+                "path": ".godot/imported/normal.png-783545fd1c583bdda938c475ebe8b573-hf1.ctex",
+                "size": 827088,
+                "sha256": "510a50bda5b3bee0a417a8ab1a9405b6cf5cda9014b1f9ee277695eb758bf4cc"
+              },
+              {
+                "path": ".godot/imported/normal.png-78515fd9fffa733dc959e78557fe54f1-hf1.ctex",
+                "size": 170184,
+                "sha256": "26ec6eeffb7e8d544adab06e570e0b2cbba4a2acc6f9285bf47204a138b970d9"
+              },
+              {
+                "path": ".godot/imported/normal.png-7952338deb4a31282b87499fff3db021-hf1.ctex",
+                "size": 766184,
+                "sha256": "141828fdb8b1155a8aef4d7c461af4433a822c5d28bfd93c84e5d08f31c79960"
+              },
+              {
+                "path": ".godot/imported/normal.png-7bdbb07a7e7b1186223efa6077a0c4d3-hf1.ctex",
+                "size": 905334,
+                "sha256": "3ecf575a8148649b43001076248c6e32a094fa920fa81c3f48573e19ee22f4fb"
+              },
+              {
+                "path": ".godot/imported/normal.png-816e44086e0283f789bef0766bd9e452-hf1.ctex",
+                "size": 627808,
+                "sha256": "f7964342705ad069755cdde141d189c8ba849455b25f0222bb36f1ab3c08176a"
+              },
+              {
+                "path": ".godot/imported/normal.png-82d5a226b24b2366e6ae79008c038a02-hf1.ctex",
+                "size": 161496,
+                "sha256": "89c2a70b1e72d69d397f2eda0a950361f7bcae0b22aac7603bc92eba9d331f36"
+              },
+              {
+                "path": ".godot/imported/normal.png-83183c8b8df04e4e606c793dcc6cb719-hf1.ctex",
+                "size": 757188,
+                "sha256": "33e312df7a3ca1b9668ed9471ce105e7b97fe828bf63e5556566d9e1613bb1a7"
+              },
+              {
+                "path": ".godot/imported/normal.png-84609278262467d19d535b5ff2cb9fbe-hf1.ctex",
+                "size": 175560,
+                "sha256": "188f7d36f0a39a0e80a7c26df67b72eb1ba310f1a2dadbe07a08681ed3a82b48"
+              },
+              {
+                "path": ".godot/imported/normal.png-84b36179063582d5e2fac330a0575719-hf1.ctex",
+                "size": 179246,
+                "sha256": "d8844a5f0e4b83e59aed66135cdb43039aa56735e9c7d17c386d79e53536f20c"
+              },
+              {
+                "path": ".godot/imported/normal.png-887cbe8a1043e55e59802523db1ff42d-hf1.ctex",
+                "size": 157598,
+                "sha256": "a42b1a747680abce7bda40e45f7bc133192e8a0ba47fd6cc409b704439a564c9"
+              },
+              {
+                "path": ".godot/imported/normal.png-930a823f7d20af521f7633c55900e533-hf1.ctex",
+                "size": 768988,
+                "sha256": "789cc6e869c8e9b743d43ce3854100cdefa1d9cd851d290447bc6f36786bf778"
+              },
+              {
+                "path": ".godot/imported/normal.png-9ca01266f34572b41635e2e67a0be1a1-hf1.ctex",
+                "size": 151054,
+                "sha256": "32d8896db8d5ce16bedabfe60468d2d7ef29efe4f8d3eea8b70acd651b184736"
+              },
+              {
+                "path": ".godot/imported/normal.png-a3cfc866589659a0cff654c84166ef97-hf1.ctex",
+                "size": 646102,
+                "sha256": "24e59edf77cdd5ff3e432a9b9b1c6c3729b3b7f6cf6f7a3a92ea63c311ba65dd"
+              },
+              {
+                "path": ".godot/imported/normal.png-a8b035c6dd1fda7b486c73b5d86f9bda-hf1.ctex",
+                "size": 1184096,
+                "sha256": "f3b38697670f38d0abbc5b9a7756a8292094f2a9808f57d5dea2d667e9896c73"
+              },
+              {
+                "path": ".godot/imported/normal.png-ac8b6a4587100a3b14e32ff865eee814-hf1.ctex",
+                "size": 808496,
+                "sha256": "7561b94f44af2f8bc2fabc7dfa1710fbf600a55a5420ac6c2720b555cc81c85c"
+              },
+              {
+                "path": ".godot/imported/normal.png-b24a82e81df68f35402e391420338595-hf1.ctex",
+                "size": 781232,
+                "sha256": "1d9a44c2ce75b46a077ce458a632b1d20684e76bb59dcbae90290a4ca53b79fa"
+              },
+              {
+                "path": ".godot/imported/normal.png-b27220181e910779b87f5553af005b8d-hf1.ctex",
+                "size": 553634,
+                "sha256": "5f1aedad25f6a5fb61a8471d2748c6d30349c83110b795ffa510580a76bbfa71"
+              },
+              {
+                "path": ".godot/imported/normal.png-b4cbae85701957b0496f422a04615091-hf1.ctex",
+                "size": 177722,
+                "sha256": "8e1cadc72c0f7f5f79fd52164414164fb595d80e31ffce91f7b5c58c48f47301"
+              },
+              {
+                "path": ".godot/imported/normal.png-b8b9edd63a41cb9da895c065a7b06b15-hf1.ctex",
+                "size": 148598,
+                "sha256": "79167a84a4ae7b3acfa9f3bdf1b149c7b0aaa05b1a10d1d0606887012b46d3e9"
+              },
+              {
+                "path": ".godot/imported/normal.png-bf8fc35995892bee24027f8b4dbc0688-hf1.ctex",
+                "size": 184090,
+                "sha256": "ffb9b5cd33f7e27d3332e15d5c695febf9c8d00e7e9bb19f08e19a7ee963c3ea"
+              },
+              {
+                "path": ".godot/imported/normal.png-c0c8180ff98a864f344f6b7314f73887-hf1.ctex",
+                "size": 167556,
+                "sha256": "7f1a7b922f3c12e7a5d1b22dce2d9c367a050be62cc10cd6a6d909ea038a7794"
+              },
+              {
+                "path": ".godot/imported/normal.png-c5ec1c82c84a5dab719a147cfbbd2c18-hf1.ctex",
+                "size": 645690,
+                "sha256": "3adb286d256388b943fdefa0e22157eb2bd1695ecf68b6baf441256ab5d572a1"
+              },
+              {
+                "path": ".godot/imported/normal.png-ce433deafdeff515670ba705396022a5-hf1.ctex",
+                "size": 939118,
+                "sha256": "30d4532e31815ea8013beb5c5159ce5b989bf31deb7fbeeb7cfd8551f480f5e2"
+              },
+              {
+                "path": ".godot/imported/normal.png-d56a955f53f929622aaff73494e0e266-hf1.ctex",
+                "size": 933002,
+                "sha256": "1a69d460d63af5344704a5e0f43ae74776e26ea336caac448fc27eb6699da42c"
+              },
+              {
+                "path": ".godot/imported/normal.png-d606628f773717a55a4aac865415fe69-hf1.ctex",
+                "size": 593030,
+                "sha256": "82591fb20b68c311d2c0f8019bf66deff0fe96eabff0f27fafb3b9efc616f714"
+              },
+              {
+                "path": ".godot/imported/normal.png-da197e5e7e7de9007f1a1784eca09e44-hf1.ctex",
+                "size": 1322164,
+                "sha256": "7616c5f5c4cfd2f0349778fad995c473d49e283bdc3ade823dacf94f95f050c7"
+              },
+              {
+                "path": ".godot/imported/normal.png-e3e4d27d90d95bb1f8f9c467623e1cea-hf1.ctex",
+                "size": 210748,
+                "sha256": "81f06e113704126f11d93955272eb11667999513a74d2923b14c89693447cb46"
+              },
+              {
+                "path": ".godot/imported/normal.png-e849a6e9689e8690298b3c56cc478e01-hf1.ctex",
+                "size": 421656,
+                "sha256": "4a7be173cc094d03ca5823e1218470fc2edb3aa44b0380f836906829db3224ad"
+              },
+              {
+                "path": ".godot/imported/normal.png-e9aad630b7f7b6c7c4651febc624ff8b-hf1.ctex",
+                "size": 160280,
+                "sha256": "91db397b5b9b8fb8d40f9dab42de6d03f47ac7b2f5b2da107d61b141e76398ce"
+              },
+              {
+                "path": ".godot/imported/normal.png-eca2f6b05c3a36be088c22b79e34282f-hf1.ctex",
+                "size": 628396,
+                "sha256": "20304c8230e60e61e7a08ffb05bb17de68566d418a9c77d2abb64f587870358a"
+              },
+              {
+                "path": ".godot/imported/normal.png-f283ab0062c0ed1e77e0de24f68c02a9-hf1.ctex",
+                "size": 163970,
+                "sha256": "e3c26f20f3f52b12ae0178aa8897ade6335f465b66ce5642a9238c2d423e96a6"
+              },
+              {
+                "path": ".godot/imported/normal.png-f675236018ec788facaf5432fe51b49e-hf1.ctex",
+                "size": 981874,
+                "sha256": "4f6b5aa7978b4d22c53da017ce0a216fc9f6ac4976b9e83ecebbdd4528c4e8f3"
+              },
+              {
+                "path": ".godot/imported/normal.png-f84455645b286f46cc58695f9061ed83-hf1.ctex",
+                "size": 835026,
+                "sha256": "dc002e92786851cd93e68db4bb6a0a7dd048b6cfd3de391f87da32be7ea18558"
+              },
+              {
+                "path": ".godot/imported/normal.png-fd783e0f2d5715586dccefacf147e671-hf1.ctex",
+                "size": 153602,
+                "sha256": "0c9c80c3b0da9e16e5834588abbab22d89eaaf375e5ae1a3dbf4784b0f27ead4"
+              },
+              {
+                "path": ".godot/imported/snow_fur_bag.png-7d7e1c62a743e8c3e117c7183fd9e6db-hf1.ctex",
+                "size": 706624,
+                "sha256": "3e3e3b6e2091732b1e520c34f557832dc194365c1f985729575f078ef696487b"
+              },
+              {
+                "path": ".godot/imported/snow_fur_braid.png-a5f88eb79a8650e4f59547839e32a0b8-hf1.ctex",
+                "size": 603820,
+                "sha256": "d7e9168040e2f51da85e92b68540fe55a925c12c02eff8d5029e5eeeec95ae2d"
+              },
+              {
+                "path": ".godot/imported/snow_fur_no_hat.png-80de1c7bee9d4de1bdd8a6d63b9b2d4c-hf1.ctex",
+                "size": 641510,
+                "sha256": "6213900643bf2d0eccd95cd660dafd36bbcb7b4e2bedcc0cc294fa281ad911e7"
+              },
+              {
+                "path": ".godot/imported/snow_fur_outfit.png-5e6044d1a504cc3f4b78feffcbd518d7-hf1.ctex",
+                "size": 693690,
+                "sha256": "d256e725f490058ad5b2fc9c6237c5873b476201c0dfcf2320b168ae2a9ea21a"
+              },
+              {
+                "path": ".godot/imported/snow_fur_questioning.png-44e9077610bccc6838c04c7c92913ad2-hf1.ctex",
+                "size": 695086,
+                "sha256": "a812e3841cd0c9a0f353895d55a9049f9fdfef3cebd91cc0808f7d0f4ee880bb"
+              },
+              {
+                "path": ".godot/imported/snow_fur_relaxed.png-7031fdf96a914b9d0563d05676cdcb5b-hf1.ctex",
+                "size": 693550,
+                "sha256": "af0a298fcfcddc9f7554e7e522a839cd5f155321f09b3fc8110842ca5b0bc45d"
+              },
+              {
+                "path": ".godot/imported/talk_left.png-2e8b35dc0a2e90d70db09f3a555d6004-hf1.ctex",
+                "size": 813148,
+                "sha256": "d2d9fb10672d15280a5edbf4994a629ee761805660dc84bbcb196608ab9bf90a"
+              },
+              {
+                "path": ".godot/imported/talk_right.png-2856505a51fb0608fe67e8152ad728ac-hf1.ctex",
+                "size": 579560,
+                "sha256": "101f1fdb77ac0685c1a842bef156c6139c1bc0ab59c71e43167d7f81f5553b22"
+              },
+              {
+                "path": ".godot/imported/tavern_v2.png-ebef2cfef4542c332f3cfec2ef2fe680-hf1.ctex",
+                "size": 919952,
+                "sha256": "d4049d5e848761479f9926a2fac0c244a3336bc96b578f6d1f032311cc5b7c3e"
+              },
+              {
+                "path": ".godot/imported/tavern_v2_wounded.png-6b7f5c5487c040cc9a45fbc44d4e9276-hf1.ctex",
+                "size": 922844,
+                "sha256": "dd909da77eb900e9df338d0d441bfe152f128f8b9c97eb54d0d5373cd18f6164"
+              },
+              {
+                "path": ".godot/imported/traveler_angry.png-86842638c431497c056e6338444c5201-hf1.ctex",
+                "size": 816248,
+                "sha256": "2002464122539b5f05fbd09ca869fd453473603449a84d55a24198243ac4b416"
+              },
+              {
+                "path": ".godot/imported/white_dress_hat.png-7a4b05ab8a29945eca540d8711defdaf-hf1.ctex",
+                "size": 523164,
+                "sha256": "6ed93b78fb08386d5728624fc07220cd2af1f8d890fb910556ce67b537a65d9f"
+              },
+              {
+                "path": ".godot/imported/white_rabbit_hat_uniform.png-1716ea3fc1448dcc752143d259489e21-hf1.ctex",
+                "size": 490598,
+                "sha256": "b5c744102e2d33b8cee97d2fc6c010ba4f88b44181ab5871e03bc2c09333f5de"
+              },
+              {
+                "path": ".godot/imported/wounded.png-053048376b2c777fdccc74c6576e53c7-hf1.ctex",
+                "size": 1044042,
+                "sha256": "9d93eaf9471bf157333f024ba774401816d39d9a3342873d4d577575cce29254"
+              },
+              {
+                "path": "assets/characters/anfa/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "1f25783cdb47ebbeefe8b7d7608f63e3fdd79c0033fa56dab02f28c397040a0f"
+              },
+              {
+                "path": "assets/characters/anfa/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "7fe4ccd3960930534229614054e322b6729d3bdf3ea25e550b8bd13ed78b2de9"
+              },
+              {
+                "path": "assets/characters/baenbarosi/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "92d9c0ebd16304b6e2beee98a0145617c248022050fa6fb0d505b92e64da9f10"
+              },
+              {
+                "path": "assets/characters/baenbarosi/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "14d931bdb586bd5bc089ed12484d3be833fc25ee1ef1b53472b1fada4b66b12b"
+              },
+              {
+                "path": "assets/characters/binmo/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "314b51e3e277e7c65b8988a8d88dc5eb48d928820ac712dd7ac8b59ac68c5189"
+              },
+              {
+                "path": "assets/characters/binmo/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "d4dda24d19dc8138058da871b8ace1930ba5d40338db6c5e7866964aa1f893de"
+              },
+              {
+                "path": "assets/characters/bowenros/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "68a860176bc1c36e4b1af5dd3f1c3c63edc65f3a6901b2f0400194ea6665119e"
+              },
+              {
+                "path": "assets/characters/bowenros/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "adb54c35165c7580c3c375cf33bc1e7652754a6f981c255b2276d8f06abd5a37"
+              },
+              {
+                "path": "assets/characters/boyun_doctor/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "9518809eba6881a109aa99e1f1e025b374f63fb604112bd5855ff6cd861e2813"
+              },
+              {
+                "path": "assets/characters/boyun_doctor/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "0c3dc5938e92bcb9103a53908bf407920a619284e14623fe22e7bcb57af9c60b"
+              },
+              {
+                "path": "assets/characters/digeng/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "91729ea8ad3349374e07c94b36d940d87c1ac22336be7f9c9c8a4c915d0b6df9"
+              },
+              {
+                "path": "assets/characters/digeng/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "8c15bc13db5842d781a81fbf0b5234177cc1b4b011ef069cc30ada8f03c78c1e"
+              },
+              {
+                "path": "assets/characters/duomenke/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "c908d3d881e14f55441cd267dc52bf119c2f3e4cd6739b45bb4978b717416704"
+              },
+              {
+                "path": "assets/characters/duomenke/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "175243dd898b437eb829449f39bde8887bb0caf670a2cd631c8ef387a6f0f58f"
+              },
+              {
+                "path": "assets/characters/eluojin/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "a7b1949786bbddb722ca48011b4f768eb44dafaa065fa4931519b5e1401f38c7"
+              },
+              {
+                "path": "assets/characters/eluojin/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "f17d3051a30669b4eb217428f4ecd6efeac287938699cb7bf0569f3a3a6db76b"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/fur_before_boots.png.import",
+                "size": 209,
+                "sha256": "1272c507995195f6f2cbb857405851e5627af6f526cc93f3d5ba179d98a07057"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/fur_before_boots_questioning.png.import",
+                "size": 221,
+                "sha256": "93555e47fa9f421e582b35ec29712255ad568443bd57406d2888e21cb7bae296"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/snow_fur_bag.png.import",
+                "size": 205,
+                "sha256": "8965233d637ba6fe6baf5aa3f5621ff27e5421f60c438976aafae801681af207"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/snow_fur_braid.png.import",
+                "size": 207,
+                "sha256": "5d76a8afd0f89fd033e075646b4301627590e874b1cc6d54a762a8b96cf3ef54"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/snow_fur_no_hat.png.import",
+                "size": 208,
+                "sha256": "704e24f1b611985d0bca3b5e36d282694684d5697f9ac31bb1a19c9910178bbf"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/snow_fur_outfit.png.import",
+                "size": 208,
+                "sha256": "6ae1d4175731201360ace7550e9e8640f1f732f9a0f43ec631fdb35afd9d643b"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/snow_fur_questioning.png.import",
+                "size": 213,
+                "sha256": "22dd7f77a0cf0831d68016c1d6472c0bb8f82d1b945645858f4e5646ace99bda"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/snow_fur_relaxed.png.import",
+                "size": 209,
+                "sha256": "b9a87f38629167e4e3719330d597d358e6eb894dc54c7e7ff9854ed5c429655a"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/white_dress_hat.png.import",
+                "size": 208,
+                "sha256": "bddffa1bd81a22696854d3cc3a7a3c3b888213bf2dacb46a0f728f8f6cf7f9be"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/white_rabbit_hat_uniform.png.import",
+                "size": 217,
+                "sha256": "e3a3a88bfa00418d7cc0ddaf68fd72921fafde481652094b95adfb956c6189fd"
+              },
+              {
+                "path": "assets/characters/faen/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "58a873d301d30c5b61efa572629bac866d5f7f42038225b703ef1ddff10f398d"
+              },
+              {
+                "path": "assets/characters/faen/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "7eece69b7a84bfa148791a75fa62f3cfbd39b1bde482204828a2033708e68aa7"
+              },
+              {
+                "path": "assets/characters/famule/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "124b8394f96e8c8e63aed6cc317507be68af25534f5016c724c373893fcfc1ab"
+              },
+              {
+                "path": "assets/characters/famule/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "91ce01759e4ffe3f1fda4b6181f0e3bea50b42f1c823c95371f3e08df4d02605"
+              },
+              {
+                "path": "assets/characters/guluxiduo/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "aad1addda208753adc13d2545ab20ed32d40a9ed2c8563c98946dbc8dc91ef86"
+              },
+              {
+                "path": "assets/characters/guluxiduo/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "7bea0c769ebfa1dbe4e597dbf1680d0d85feecd0a452fe2e9b332a709f02fc0d"
+              },
+              {
+                "path": "assets/characters/guokekai/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "e6378a0be7abfb4c55fb446a5fd5356a83fb7f91be61fd9392b8b26bbe19abab"
+              },
+              {
+                "path": "assets/characters/guokekai/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "ca1216218cb0d05a845f57a17cf60031f66bc5dc5776541392e12f9666a85c32"
+              },
+              {
+                "path": "assets/characters/haruluoba/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "484e50f0d40e80b1d5229868d23407a8bd0bdd8356ef478b014ff25234a128f3"
+              },
+              {
+                "path": "assets/characters/haruluoba/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "760830fab96840762a4255bbf236d7aeb30be6201b637992aa974ffda638d6ef"
+              },
+              {
+                "path": "assets/characters/harveyin/portraits/bust/concerned.png.import",
+                "size": 201,
+                "sha256": "a8d9a1a01b4e217bf80438d30e54648d86e0b3df328245dd15ced74a218192f9"
+              },
+              {
+                "path": "assets/characters/harveyin/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "852cc48b5b74d502b6c021668affe31d647e558f9f6f98d2a48a5aed3b2c7907"
+              },
+              {
+                "path": "assets/characters/harveyin/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "b67edc83ec67d574b98d5ac37f884ef0a1b2c35a30d3ef413f192ce96ae5422d"
+              },
+              {
+                "path": "assets/characters/iftrona/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "1c2eeecf34c26735da756f6104bcc28594ece5ec297c0d7d43d4a51d9394e799"
+              },
+              {
+                "path": "assets/characters/jimiros/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "bd4b6cdf18e578cccc939f728624d666f829ee5bddac2833df9b7327f95bbca5"
+              },
+              {
+                "path": "assets/characters/jimiros/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "89e7e23ba824686f8141991fb771eb03ce33dd2792e58a50a09d9cb6d83dcfd3"
+              },
+              {
+                "path": "assets/characters/jixian/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "fbd964a9e933f6b541217564b9a1427e059aa5f37e1083877956f47dd62b3f55"
+              },
+              {
+                "path": "assets/characters/jixian/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "c29fa22e45cdf2d68d9d73bfa554028c75da8111a90777674e0da02f5673bb17"
+              },
+              {
+                "path": "assets/characters/komino/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "fe6613ea80313b263a8a58768cb0242b924324947727ae5aab50c258a9b178b0"
+              },
+              {
+                "path": "assets/characters/komino/portraits/bust/talk_right.png.import",
+                "size": 203,
+                "sha256": "49865fcaf149eadd0a3946130e6ded832d498c634d0d7af934482bdff4776fb1"
+              },
+              {
+                "path": "assets/characters/komino/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "3a14c293c2b5a3ab6da906ebead6ad2a0bc01d68d981df420ec66703e68c732d"
+              },
+              {
+                "path": "assets/characters/koregefu/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "2ac51392fb702ce566005f8973e6fa40668f07941693871f1e37e115a0f73e40"
+              },
+              {
+                "path": "assets/characters/koregefu/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "fa96be48c4b58493821a739c0b1ef9d36ebc53fe067d9d7b39ff30e06f86a808"
+              },
+              {
+                "path": "assets/characters/linxin/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "2b9b8622233742e0936d7f55810a26b4b2d6e2f2ce5b711f9ee6f6519dbc13f2"
+              },
+              {
+                "path": "assets/characters/linxin/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "e1a337e7427680975ee39dd17f20be20d3a7138dd648590dd60f164c3da6a619"
+              },
+              {
+                "path": "assets/characters/liske/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "b8ff83959e401d7d9504627d4e69d41dae265cbdb081a6fd8038c0463ab9e3ae"
+              },
+              {
+                "path": "assets/characters/liske/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "352b004774278b27538d74b0cec1ef0cc029a1378dc204548e56fc2ce8cbb3a8"
+              },
+              {
+                "path": "assets/characters/lizi/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "9b7c86a4c4de91f6f30c56544dce10c43cf7a33b07369321f6a99ec93036640c"
+              },
+              {
+                "path": "assets/characters/lizi/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "0c3895ccdb56a8fc4043817c11091e1da5d6b6585b736daa8bb49a486ec5f49e"
+              },
+              {
+                "path": "assets/characters/longke_liejin/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "08e8f7c7a3ea5df7f002cfd423564066e92069d67ba1065a49910a48b88e3b0c"
+              },
+              {
+                "path": "assets/characters/longke_liejin/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "c37796b39372ad333dceac0ab438d6d803cea9058800643db0d3b52de2ef688e"
+              },
+              {
+                "path": "assets/characters/luger/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "8d801e670e921e54f67daa6fa88b5177480ee895097416e26be9c495527b8a78"
+              },
+              {
+                "path": "assets/characters/luger/portraits/bust/talk_left.png.import",
+                "size": 202,
+                "sha256": "368fe96f9591b55ac715d3abe47aa284eba6f84e82a7a88cbe2e1d001bbed9b7"
+              },
+              {
+                "path": "assets/characters/luger/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "5751cfdf0b4a16b1ef098e830c392a243b98c84e66a4fdd28ee24d9a6cdd0d0a"
+              },
+              {
+                "path": "assets/characters/luozi/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "c3625d78cda9164fbca59a0cbe587dc6bc9b2a111ddfad1116272769a0806f46"
+              },
+              {
+                "path": "assets/characters/luozi/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "f9e1cdeca71f3a3caf86c3ccd1436c99a7a94d7d7a13568287d389cb9c90c5d0"
+              },
+              {
+                "path": "assets/characters/maoqi/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "006fd62246d4d86564c274e5200e5d913ebd95bfba0d6b46b933c6c9ebb67b93"
+              },
+              {
+                "path": "assets/characters/maoqi/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "f083c6f2eb76a1c20da1382d14fda5a0495c89f6c69e495bce40c0b428357bc6"
+              },
+              {
+                "path": "assets/characters/minxi/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "a9060258a5c4f80ea69ea9d091753e12087f1fb93aff7681e69734fa284db3fe"
+              },
+              {
+                "path": "assets/characters/minxi/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "29062d2c9ca12e23429a5b49185c2d7f7353f4d06ecb83c1b023e6e869302344"
+              },
+              {
+                "path": "assets/characters/mowa/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "5d8623288b88cf5b5b0ebf00fe21e6e17653db6db3e0d62322e7907cb9cd60e9"
+              },
+              {
+                "path": "assets/characters/mowa/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "947415b83ac1bac624b31c91dc39c973eaba561f707b7bb25009d5c76533907e"
+              },
+              {
+                "path": "assets/characters/nanfen/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "caada44feb244e26e598b765da183068f5fb3c7c5d79b6c732e9e4ae9773bd7e"
+              },
+              {
+                "path": "assets/characters/nanfen/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "f4dc809992278537b8e095d9160635a1d4125f89d7eab33eb66716c97b080ce2"
+              },
+              {
+                "path": "assets/characters/old_bandit_leader/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "efd6d2a02a7fc97c18f308b99853e23a270dd32e394757d85eec131922544e04"
+              },
+              {
+                "path": "assets/characters/old_bandit_leader/portraits/bust/tavern_v2.png.import",
+                "size": 202,
+                "sha256": "b30a697f2036ea4bab2ddb15e42ca0e481c437ae880eb55dbbb45e37abb336af"
+              },
+              {
+                "path": "assets/characters/old_bandit_leader/portraits/bust/tavern_v2_wounded.png.import",
+                "size": 209,
+                "sha256": "05c944545e79fe06ce328b140ce4fc94d919ea3a0008842b511a18bcea1d91fa"
+              },
+              {
+                "path": "assets/characters/old_bandit_leader/portraits/bust/wounded.png.import",
+                "size": 200,
+                "sha256": "2c0fb2617e74256fb34416c4ffdd3093868b490ce57a2adf063feea414461f3c"
+              },
+              {
+                "path": "assets/characters/old_bandit_leader/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "75dbdc6f6f7efabd1ef75671affd95ec31de9c780d0cf7e69750b1399e94e5c2"
+              },
+              {
+                "path": "assets/characters/sheryl/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "4c420df0e7a9c977bd2d537d08814b11975b5844ae9b6d9b9f7c951a3c3c56b7"
+              },
+              {
+                "path": "assets/characters/sheryl/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "63c4021c4586f8e4579a25b0b40c1c8478322024fe0c6f045fbe425d07655815"
+              },
+              {
+                "path": "assets/characters/xizqiao/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "6b2022024cdcf99b2017f803c3de9481e527121325167a19ec526ab952775d91"
+              },
+              {
+                "path": "assets/characters/xizqiao/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "f2fd4f9a45a3b6882474f905335d2e31e931d41b5789e9bf1d3c629c9e25a492"
+              },
+              {
+                "path": "assets/characters/yefei/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "5c6ef74ae9e49a8fdf5649b5e13666e7decec5a7ef92735bfdec1614e4c1d49d"
+              },
+              {
+                "path": "assets/characters/yefei/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "7f214e54db61fd08de88fc89074fecbb7f4021aa2bee6d9139736d7058223541"
+              },
+              {
+                "path": "assets/characters/yuqie/portraits/bust/bandit_leader_v2.png.import",
+                "size": 208,
+                "sha256": "cffc4a5ceeb73e840bf64f2772a7e332cf64f99954aba5c77c96320b1fd5e677"
+              },
+              {
+                "path": "assets/characters/yuqie/portraits/bust/injured_crutches.png.import",
+                "size": 209,
+                "sha256": "df82ca4ce2b067dd72bab8dda899ebed5a4d38d10d5904c9b28de9543a21b539"
+              },
+              {
+                "path": "assets/characters/yuqie/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "623643f17d82d275d995f4676533282e29846a8b82b9df38c047c20be8e41e30"
+              },
+              {
+                "path": "assets/characters/yuqie/portraits/bust/traveler_angry.png.import",
+                "size": 206,
+                "sha256": "907a83d647c02391560df0d52abb768254116d3248c7276a88e556ea550b277f"
+              },
+              {
+                "path": "assets/characters/yuqie/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "0123cb79ccbe21bbe5437f912e5b4fae32f4b4b740626366786c453a2d453775"
+              },
+              {
+                "path": "assets/world/maps/keldral_model_donut.jpg.import",
+                "size": 212,
+                "sha256": "61983389ce68eeb694d9ac2c2077a42674e50f39e6f8624467b0498aa3aa7166"
+              },
+              {
+                "path": "assets/world/maps/keldral_model_egg_section.jpg.import",
+                "size": 218,
+                "sha256": "31f620de04acd9b089dc70470a2665f7e70ec2a0a5f05837d2a2301f61d48432"
+              },
+              {
+                "path": "assets/world/maps/keldral_model_sketch.jpg.import",
+                "size": 213,
+                "sha256": "55238f23dae1bf022bed62b53c3896cb7e65f27e8bb1498a27d730a0a1bba836"
+              },
+              {
+                "path": "assets/world/maps/keldral_region_sketch.jpg.import",
+                "size": 214,
+                "sha256": "0b801eaad26cc1b49fcbfaa55fc72817cb7d328255bfdd9508a7fc35eebeef09"
+              },
+              {
+                "path": "assets/world/maps/keldral_world_map.png.import",
+                "size": 209,
+                "sha256": "d2c6a60de143a8813b4bf5b942eaf501224e1bc8182485ffc067f4e6c3db5398"
+              }
+            ],
+            "unpacked_size": 48356985
+          },
+          "windows": {
+            "kind": "content_patch",
+            "schema_version": 2,
+            "base_id": "iftrona-1.8-20261130",
+            "version": "1.8.0.1",
+            "platform": "windows",
+            "engine_version": "4.7.2",
+            "compression": "deflate",
+            "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.0.1/Iftrona_content_1.8.0.1_Windows.zip",
+            "file_name": "Iftrona_content_1.8.0.1_Windows.zip",
+            "size": 48278815,
+            "sha256": "c6e9ad142b71a0e6ee8ed424d805bd7882aff8cb24f965f2a34017092172bace",
+            "runtime_size": 48394637,
+            "runtime_sha256": "340c022dec415e5bed23b13cfd00f8285d2c5d264632d7dd4bc06974634af4cb",
+            "entries": [
+              {
+                "path": ".godot/imported/bandit_leader_v2.png-aa41d40bc3bfbe18f131c5e010ee3620-hf1.ctex",
+                "size": 1065974,
+                "sha256": "b63173e591f2b095fbc4238c20a77e759d1137b09eebf50a600942a0af2bc934"
+              },
+              {
+                "path": ".godot/imported/concerned.png-9bbc02515b5ac7e50e25dffcccdae6e9-hf1.ctex",
+                "size": 1321470,
+                "sha256": "6b1d20497f1fae891b8943f337314478fdf0c7122dac854d1d5a901fd21989f4"
+              },
+              {
+                "path": ".godot/imported/fur_before_boots.png-4efd57428930179aac5adce0aa242712-hf1.ctex",
+                "size": 615664,
+                "sha256": "4a0dcdd04a96e44f855670491b60a6b45efff9c8694f2467558d0e002336d12b"
+              },
+              {
+                "path": ".godot/imported/fur_before_boots_questioning.png-c335b51c683251abfaf26a1789990d39-hf1.ctex",
+                "size": 616280,
+                "sha256": "9dd9a88e70f71f9cc31498445f8e5cf5d606464bade6c211e5a9a369f25dc8b6"
+              },
+              {
+                "path": ".godot/imported/injured_crutches.png-0898882f0dc0929f4170422bfa38709c-hf1.ctex",
+                "size": 1200528,
+                "sha256": "fa1ee09231d3c9371b5b13d3fdaa4e31a2b88f0aec88a23fc61b9acbd11b18e5"
+              },
+              {
+                "path": ".godot/imported/keldral_model_donut.jpg-bc183ee2417d23b95423ca628403ea99-hf1.ctex",
+                "size": 314660,
+                "sha256": "93625e377b050972b62fc4f5bfc7d1bb7400080af302db805c562bcb879c6570"
+              },
+              {
+                "path": ".godot/imported/keldral_model_egg_section.jpg-2acc3ae94652638b01ce1f90aa107e09-hf1.ctex",
+                "size": 325728,
+                "sha256": "2facae1cd5645b0e35465a925bb1dd6031ed8badd81d6a0dbfa02fa5105b0eb8"
+              },
+              {
+                "path": ".godot/imported/keldral_model_sketch.jpg-a56b6d88f9a3a29005d4d1d02358c5ff-hf1.ctex",
+                "size": 746660,
+                "sha256": "e199caa6d6eabba5ece643cf69f7810f13dafc222b4dcdc59925faa2406a15a9"
+              },
+              {
+                "path": ".godot/imported/keldral_region_sketch.jpg-9420f6fd98f416b2208fc3cff07db31c-hf1.ctex",
+                "size": 297032,
+                "sha256": "333d68f4bf7fd8ffcc470726eae4604747b1ac246bc39875670eb9a032752acd"
+              },
+              {
+                "path": ".godot/imported/keldral_world_map.png-5f1f90d14d28e15db7dec75a5df7b8cd-hf1.ctex",
+                "size": 32712,
+                "sha256": "98c90be08216634a19a2286d4a23e388f6bbc7d52b52660d295aefb2f9804d08"
+              },
+              {
+                "path": ".godot/imported/normal.png-031cb05913683333d4f811b19f33fb77-hf1.ctex",
+                "size": 164610,
+                "sha256": "2fe63472cde4a79130ccb79abdad3a565d9533f0b8010fe208698a1c4b6495d1"
+              },
+              {
+                "path": ".godot/imported/normal.png-12ae72b5a67abae29e1c340c971af014-hf1.ctex",
+                "size": 148410,
+                "sha256": "d9010d1736cadb4dc46b0661e635dfd047627007ef11adadd63a76823f8ba8be"
+              },
+              {
+                "path": ".godot/imported/normal.png-1685872f9a7d1c9964a9f0826313fec8-hf1.ctex",
+                "size": 156444,
+                "sha256": "f1fd1b00a1811353111e65c2d84969ff7b8680f53f01c88d582c69122bd0326c"
+              },
+              {
+                "path": ".godot/imported/normal.png-19ca0b4c7f9844bc1bec637d17d1d6c9-hf1.ctex",
+                "size": 628780,
+                "sha256": "407b51488672c5e5b1109b9b19ab986a01c0f2cb70578255b91ebacc0ac2d20c"
+              },
+              {
+                "path": ".godot/imported/normal.png-1cfa9c303741ccb0080d246dcb71325e-hf1.ctex",
+                "size": 636772,
+                "sha256": "7bacfac2ae3cad944701d5480c966df02736bd40e8b8519db40a4d1ad131a83d"
+              },
+              {
+                "path": ".godot/imported/normal.png-1f0909b1870c232ef55d289dbe1093a3-hf1.ctex",
+                "size": 175718,
+                "sha256": "f33da7ae155c2cbb5571ec73db25aa8a5b4b3dc01e0de159b92508379b2eea75"
+              },
+              {
+                "path": ".godot/imported/normal.png-1faf699e345b4f40ca3c031e903a7648-hf1.ctex",
+                "size": 164438,
+                "sha256": "bebd8f0552920b703027075bdbc68f3f27ca55276cd0c3fbf00d41d8cd48da2b"
+              },
+              {
+                "path": ".godot/imported/normal.png-225d68734f214dc42a2caeabf45bf256-hf1.ctex",
+                "size": 149784,
+                "sha256": "a3918e47176d8d8e0f3dfb94eb03bd2745e447a4920e22ebb9da0bb65f76b232"
+              },
+              {
+                "path": ".godot/imported/normal.png-2590aa21f3cd93bc5477efef337032bc-hf1.ctex",
+                "size": 1037536,
+                "sha256": "080bd3d565a8a34a8a0489018b0e11d666b29aad2b52fc082b5c8abafb4366fb"
+              },
+              {
+                "path": ".godot/imported/normal.png-273fbe9f0efb1b953529f62874462304-hf1.ctex",
+                "size": 175830,
+                "sha256": "dd2b218bacc2ed285ed8833a2495f6cd5aa0fce3301d2cbadfa5f538089be67e"
+              },
+              {
+                "path": ".godot/imported/normal.png-28618263598edfffb39e4d79d89a28fa-hf1.ctex",
+                "size": 166138,
+                "sha256": "e1e1b1c391cf69e87a2894ab55f09346e53863cab23fcfc8a52acb5c2ff4c1ca"
+              },
+              {
+                "path": ".godot/imported/normal.png-29321e1d0c608bab1c062db2839340fa-hf1.ctex",
+                "size": 769040,
+                "sha256": "d33b1de1bf52d1e2d7dbc5b793d53f52f01ea508bef6b74794cc3d432a4a9074"
+              },
+              {
+                "path": ".godot/imported/normal.png-2a643234fcc4998a660d0d7804ba7dd5-hf1.ctex",
+                "size": 492180,
+                "sha256": "aa96c65e40693a6ef5418b72092b4e9a14f6351b1c6833ea12a8b7b1c5fe6321"
+              },
+              {
+                "path": ".godot/imported/normal.png-2b896be0cb756f1598beeef9354a6a95-hf1.ctex",
+                "size": 163624,
+                "sha256": "14e08a06e590123b00dec67299fe33e54b7775c17f7b1cb95e4dc934570cbf55"
+              },
+              {
+                "path": ".godot/imported/normal.png-3d6d22c96d1a70d426c2eab8ac5e79cd-hf1.ctex",
+                "size": 168816,
+                "sha256": "884e79940497d689f00fcbf0225d8e5b0c380d7980aaccde6813d461574afc84"
+              },
+              {
+                "path": ".godot/imported/normal.png-3fb63b18043fdbff147a57847a746f24-hf1.ctex",
+                "size": 158582,
+                "sha256": "dedad9e5394bea66374827362da449a7fdf79427607bfea0b204b45e1e031886"
+              },
+              {
+                "path": ".godot/imported/normal.png-40a9988bb4c83845d007823087a67b87-hf1.ctex",
+                "size": 172084,
+                "sha256": "53b26bf9f259824871fbca2a4919bc0218bb3015944d29bf68f2bce13eb9b012"
+              },
+              {
+                "path": ".godot/imported/normal.png-42810e512218cd45b74df30170dc917e-hf1.ctex",
+                "size": 1024692,
+                "sha256": "c90c9ff9d6d675d1d94d75984a2b14bc69ec73188a130000a963dc17bc72f1da"
+              },
+              {
+                "path": ".godot/imported/normal.png-46730c7e06d2f84a22703a4fece0247a-hf1.ctex",
+                "size": 146746,
+                "sha256": "b8c0c0f4c942863c8c04d9c33e3cd99a45ec79520551a4ed2fc41b7d5cc614f1"
+              },
+              {
+                "path": ".godot/imported/normal.png-4b8b381b1284edd40963e67b2cc06437-hf1.ctex",
+                "size": 800150,
+                "sha256": "91a7142ab2c0dd65986f6e8a4b1895a91094c7364d5609f35d5508bbb710938e"
+              },
+              {
+                "path": ".godot/imported/normal.png-509f1fadb2f8ca6bd3c5b9d9f8ddaa66-hf1.ctex",
+                "size": 630734,
+                "sha256": "1684aafd05a957628541b962529232ada9595ab036d3201aed7fe9dbb9bc4cb4"
+              },
+              {
+                "path": ".godot/imported/normal.png-5427bb4b6dde383a9a7194f6b6333fa4-hf1.ctex",
+                "size": 175752,
+                "sha256": "6f34a70311af4fca703fc5926d5e7347b24a30caf4d0d59f2acef3974ffa7860"
+              },
+              {
+                "path": ".godot/imported/normal.png-5447a9a8b2a1b5acaf42cf8b2559cdb0-hf1.ctex",
+                "size": 180298,
+                "sha256": "4688c0a5fc1b05eb39cd3433edf67accefa8cab927836de3941cbfd5349d256a"
+              },
+              {
+                "path": ".godot/imported/normal.png-5c7d1fc54880e9fc3d4005f2b719e1ff-hf1.ctex",
+                "size": 812994,
+                "sha256": "50e173ae135422ff307dc883de9f80f8e9ea3508bd9f221ba5f3f0e3edab5a74"
+              },
+              {
+                "path": ".godot/imported/normal.png-5de480f4bd577ca2f37bdf805d4831e5-hf1.ctex",
+                "size": 160728,
+                "sha256": "4bac569b52e00d624441f3e5a221e40b077092b8b5aeecbd09b17e87259f2504"
+              },
+              {
+                "path": ".godot/imported/normal.png-601f4bdf63fc69c2cdcbe67055f1c187-hf1.ctex",
+                "size": 215490,
+                "sha256": "331afc3124d8b7570e5fc75fc29f20a0fd52b5f847b26c7df29a4d28d2770131"
+              },
+              {
+                "path": ".godot/imported/normal.png-68694b27799a7eab48d24f0fb48a887b-hf1.ctex",
+                "size": 708692,
+                "sha256": "0e33f5506401353e4ab302919997031c4effa8366af049b2b6ce21199f7b3c63"
+              },
+              {
+                "path": ".godot/imported/normal.png-6a47a7526545e13a7e6a8032cef820e5-hf1.ctex",
+                "size": 649702,
+                "sha256": "acb86b79e4099cd070d06ea66c50813b33ffe7eec712556ff300b8ea76045488"
+              },
+              {
+                "path": ".godot/imported/normal.png-6d7961fc0c5056f98929f400497434d6-hf1.ctex",
+                "size": 157934,
+                "sha256": "79095536aa31cc9c5980b3ab9153a8c79080a776c98d48de2477cac2fcc8a79f"
+              },
+              {
+                "path": ".godot/imported/normal.png-6f50cacfba1832cf501081aa88fbca79-hf1.ctex",
+                "size": 1042164,
+                "sha256": "4ae94487504d9bbe9d53ad40a0bd2c60548196214aed62b7e1a1e64b9966d349"
+              },
+              {
+                "path": ".godot/imported/normal.png-6f9b9e123b2c994eb97d6520f92dc4a8-hf1.ctex",
+                "size": 516666,
+                "sha256": "515b5ffe55f6d9aef158f2f632b0b65f606b9c052fa3a3193b28c0e2815aac3d"
+              },
+              {
+                "path": ".godot/imported/normal.png-72df8753bde54232b478fcc7ea8b6448-hf1.ctex",
+                "size": 185778,
+                "sha256": "c27539c375dd45ad1666d8b9563bd489fdb4586ed065d90a276a0c7932d1f9cc"
+              },
+              {
+                "path": ".godot/imported/normal.png-77b2001be3f8ad64c2c771fb8fb5f2bc-hf1.ctex",
+                "size": 433004,
+                "sha256": "1f21f2ab71b382f724053d987011caf9ff7a77be469c1435cfc3f625082870fc"
+              },
+              {
+                "path": ".godot/imported/normal.png-783545fd1c583bdda938c475ebe8b573-hf1.ctex",
+                "size": 827088,
+                "sha256": "510a50bda5b3bee0a417a8ab1a9405b6cf5cda9014b1f9ee277695eb758bf4cc"
+              },
+              {
+                "path": ".godot/imported/normal.png-78515fd9fffa733dc959e78557fe54f1-hf1.ctex",
+                "size": 170184,
+                "sha256": "26ec6eeffb7e8d544adab06e570e0b2cbba4a2acc6f9285bf47204a138b970d9"
+              },
+              {
+                "path": ".godot/imported/normal.png-7952338deb4a31282b87499fff3db021-hf1.ctex",
+                "size": 766184,
+                "sha256": "141828fdb8b1155a8aef4d7c461af4433a822c5d28bfd93c84e5d08f31c79960"
+              },
+              {
+                "path": ".godot/imported/normal.png-7bdbb07a7e7b1186223efa6077a0c4d3-hf1.ctex",
+                "size": 905334,
+                "sha256": "3ecf575a8148649b43001076248c6e32a094fa920fa81c3f48573e19ee22f4fb"
+              },
+              {
+                "path": ".godot/imported/normal.png-816e44086e0283f789bef0766bd9e452-hf1.ctex",
+                "size": 627808,
+                "sha256": "f7964342705ad069755cdde141d189c8ba849455b25f0222bb36f1ab3c08176a"
+              },
+              {
+                "path": ".godot/imported/normal.png-82d5a226b24b2366e6ae79008c038a02-hf1.ctex",
+                "size": 161496,
+                "sha256": "89c2a70b1e72d69d397f2eda0a950361f7bcae0b22aac7603bc92eba9d331f36"
+              },
+              {
+                "path": ".godot/imported/normal.png-83183c8b8df04e4e606c793dcc6cb719-hf1.ctex",
+                "size": 757188,
+                "sha256": "33e312df7a3ca1b9668ed9471ce105e7b97fe828bf63e5556566d9e1613bb1a7"
+              },
+              {
+                "path": ".godot/imported/normal.png-84609278262467d19d535b5ff2cb9fbe-hf1.ctex",
+                "size": 175560,
+                "sha256": "188f7d36f0a39a0e80a7c26df67b72eb1ba310f1a2dadbe07a08681ed3a82b48"
+              },
+              {
+                "path": ".godot/imported/normal.png-84b36179063582d5e2fac330a0575719-hf1.ctex",
+                "size": 179246,
+                "sha256": "d8844a5f0e4b83e59aed66135cdb43039aa56735e9c7d17c386d79e53536f20c"
+              },
+              {
+                "path": ".godot/imported/normal.png-887cbe8a1043e55e59802523db1ff42d-hf1.ctex",
+                "size": 157598,
+                "sha256": "a42b1a747680abce7bda40e45f7bc133192e8a0ba47fd6cc409b704439a564c9"
+              },
+              {
+                "path": ".godot/imported/normal.png-930a823f7d20af521f7633c55900e533-hf1.ctex",
+                "size": 768988,
+                "sha256": "789cc6e869c8e9b743d43ce3854100cdefa1d9cd851d290447bc6f36786bf778"
+              },
+              {
+                "path": ".godot/imported/normal.png-9ca01266f34572b41635e2e67a0be1a1-hf1.ctex",
+                "size": 151054,
+                "sha256": "32d8896db8d5ce16bedabfe60468d2d7ef29efe4f8d3eea8b70acd651b184736"
+              },
+              {
+                "path": ".godot/imported/normal.png-a3cfc866589659a0cff654c84166ef97-hf1.ctex",
+                "size": 646102,
+                "sha256": "24e59edf77cdd5ff3e432a9b9b1c6c3729b3b7f6cf6f7a3a92ea63c311ba65dd"
+              },
+              {
+                "path": ".godot/imported/normal.png-a8b035c6dd1fda7b486c73b5d86f9bda-hf1.ctex",
+                "size": 1184096,
+                "sha256": "f3b38697670f38d0abbc5b9a7756a8292094f2a9808f57d5dea2d667e9896c73"
+              },
+              {
+                "path": ".godot/imported/normal.png-ac8b6a4587100a3b14e32ff865eee814-hf1.ctex",
+                "size": 808496,
+                "sha256": "7561b94f44af2f8bc2fabc7dfa1710fbf600a55a5420ac6c2720b555cc81c85c"
+              },
+              {
+                "path": ".godot/imported/normal.png-b24a82e81df68f35402e391420338595-hf1.ctex",
+                "size": 781232,
+                "sha256": "1d9a44c2ce75b46a077ce458a632b1d20684e76bb59dcbae90290a4ca53b79fa"
+              },
+              {
+                "path": ".godot/imported/normal.png-b27220181e910779b87f5553af005b8d-hf1.ctex",
+                "size": 553634,
+                "sha256": "5f1aedad25f6a5fb61a8471d2748c6d30349c83110b795ffa510580a76bbfa71"
+              },
+              {
+                "path": ".godot/imported/normal.png-b4cbae85701957b0496f422a04615091-hf1.ctex",
+                "size": 177722,
+                "sha256": "8e1cadc72c0f7f5f79fd52164414164fb595d80e31ffce91f7b5c58c48f47301"
+              },
+              {
+                "path": ".godot/imported/normal.png-b8b9edd63a41cb9da895c065a7b06b15-hf1.ctex",
+                "size": 148598,
+                "sha256": "79167a84a4ae7b3acfa9f3bdf1b149c7b0aaa05b1a10d1d0606887012b46d3e9"
+              },
+              {
+                "path": ".godot/imported/normal.png-bf8fc35995892bee24027f8b4dbc0688-hf1.ctex",
+                "size": 184090,
+                "sha256": "ffb9b5cd33f7e27d3332e15d5c695febf9c8d00e7e9bb19f08e19a7ee963c3ea"
+              },
+              {
+                "path": ".godot/imported/normal.png-c0c8180ff98a864f344f6b7314f73887-hf1.ctex",
+                "size": 167556,
+                "sha256": "7f1a7b922f3c12e7a5d1b22dce2d9c367a050be62cc10cd6a6d909ea038a7794"
+              },
+              {
+                "path": ".godot/imported/normal.png-c5ec1c82c84a5dab719a147cfbbd2c18-hf1.ctex",
+                "size": 645690,
+                "sha256": "3adb286d256388b943fdefa0e22157eb2bd1695ecf68b6baf441256ab5d572a1"
+              },
+              {
+                "path": ".godot/imported/normal.png-ce433deafdeff515670ba705396022a5-hf1.ctex",
+                "size": 939118,
+                "sha256": "30d4532e31815ea8013beb5c5159ce5b989bf31deb7fbeeb7cfd8551f480f5e2"
+              },
+              {
+                "path": ".godot/imported/normal.png-d56a955f53f929622aaff73494e0e266-hf1.ctex",
+                "size": 933002,
+                "sha256": "1a69d460d63af5344704a5e0f43ae74776e26ea336caac448fc27eb6699da42c"
+              },
+              {
+                "path": ".godot/imported/normal.png-d606628f773717a55a4aac865415fe69-hf1.ctex",
+                "size": 593030,
+                "sha256": "82591fb20b68c311d2c0f8019bf66deff0fe96eabff0f27fafb3b9efc616f714"
+              },
+              {
+                "path": ".godot/imported/normal.png-da197e5e7e7de9007f1a1784eca09e44-hf1.ctex",
+                "size": 1322164,
+                "sha256": "7616c5f5c4cfd2f0349778fad995c473d49e283bdc3ade823dacf94f95f050c7"
+              },
+              {
+                "path": ".godot/imported/normal.png-e3e4d27d90d95bb1f8f9c467623e1cea-hf1.ctex",
+                "size": 210748,
+                "sha256": "81f06e113704126f11d93955272eb11667999513a74d2923b14c89693447cb46"
+              },
+              {
+                "path": ".godot/imported/normal.png-e849a6e9689e8690298b3c56cc478e01-hf1.ctex",
+                "size": 421656,
+                "sha256": "4a7be173cc094d03ca5823e1218470fc2edb3aa44b0380f836906829db3224ad"
+              },
+              {
+                "path": ".godot/imported/normal.png-e9aad630b7f7b6c7c4651febc624ff8b-hf1.ctex",
+                "size": 160280,
+                "sha256": "91db397b5b9b8fb8d40f9dab42de6d03f47ac7b2f5b2da107d61b141e76398ce"
+              },
+              {
+                "path": ".godot/imported/normal.png-eca2f6b05c3a36be088c22b79e34282f-hf1.ctex",
+                "size": 628396,
+                "sha256": "20304c8230e60e61e7a08ffb05bb17de68566d418a9c77d2abb64f587870358a"
+              },
+              {
+                "path": ".godot/imported/normal.png-f283ab0062c0ed1e77e0de24f68c02a9-hf1.ctex",
+                "size": 163970,
+                "sha256": "e3c26f20f3f52b12ae0178aa8897ade6335f465b66ce5642a9238c2d423e96a6"
+              },
+              {
+                "path": ".godot/imported/normal.png-f675236018ec788facaf5432fe51b49e-hf1.ctex",
+                "size": 981874,
+                "sha256": "4f6b5aa7978b4d22c53da017ce0a216fc9f6ac4976b9e83ecebbdd4528c4e8f3"
+              },
+              {
+                "path": ".godot/imported/normal.png-f84455645b286f46cc58695f9061ed83-hf1.ctex",
+                "size": 835026,
+                "sha256": "dc002e92786851cd93e68db4bb6a0a7dd048b6cfd3de391f87da32be7ea18558"
+              },
+              {
+                "path": ".godot/imported/normal.png-fd783e0f2d5715586dccefacf147e671-hf1.ctex",
+                "size": 153602,
+                "sha256": "0c9c80c3b0da9e16e5834588abbab22d89eaaf375e5ae1a3dbf4784b0f27ead4"
+              },
+              {
+                "path": ".godot/imported/snow_fur_bag.png-7d7e1c62a743e8c3e117c7183fd9e6db-hf1.ctex",
+                "size": 706624,
+                "sha256": "3e3e3b6e2091732b1e520c34f557832dc194365c1f985729575f078ef696487b"
+              },
+              {
+                "path": ".godot/imported/snow_fur_braid.png-a5f88eb79a8650e4f59547839e32a0b8-hf1.ctex",
+                "size": 603820,
+                "sha256": "d7e9168040e2f51da85e92b68540fe55a925c12c02eff8d5029e5eeeec95ae2d"
+              },
+              {
+                "path": ".godot/imported/snow_fur_no_hat.png-80de1c7bee9d4de1bdd8a6d63b9b2d4c-hf1.ctex",
+                "size": 641510,
+                "sha256": "6213900643bf2d0eccd95cd660dafd36bbcb7b4e2bedcc0cc294fa281ad911e7"
+              },
+              {
+                "path": ".godot/imported/snow_fur_outfit.png-5e6044d1a504cc3f4b78feffcbd518d7-hf1.ctex",
+                "size": 693690,
+                "sha256": "d256e725f490058ad5b2fc9c6237c5873b476201c0dfcf2320b168ae2a9ea21a"
+              },
+              {
+                "path": ".godot/imported/snow_fur_questioning.png-44e9077610bccc6838c04c7c92913ad2-hf1.ctex",
+                "size": 695086,
+                "sha256": "a812e3841cd0c9a0f353895d55a9049f9fdfef3cebd91cc0808f7d0f4ee880bb"
+              },
+              {
+                "path": ".godot/imported/snow_fur_relaxed.png-7031fdf96a914b9d0563d05676cdcb5b-hf1.ctex",
+                "size": 693550,
+                "sha256": "af0a298fcfcddc9f7554e7e522a839cd5f155321f09b3fc8110842ca5b0bc45d"
+              },
+              {
+                "path": ".godot/imported/talk_left.png-2e8b35dc0a2e90d70db09f3a555d6004-hf1.ctex",
+                "size": 813148,
+                "sha256": "d2d9fb10672d15280a5edbf4994a629ee761805660dc84bbcb196608ab9bf90a"
+              },
+              {
+                "path": ".godot/imported/talk_right.png-2856505a51fb0608fe67e8152ad728ac-hf1.ctex",
+                "size": 579560,
+                "sha256": "101f1fdb77ac0685c1a842bef156c6139c1bc0ab59c71e43167d7f81f5553b22"
+              },
+              {
+                "path": ".godot/imported/tavern_v2.png-ebef2cfef4542c332f3cfec2ef2fe680-hf1.ctex",
+                "size": 919952,
+                "sha256": "d4049d5e848761479f9926a2fac0c244a3336bc96b578f6d1f032311cc5b7c3e"
+              },
+              {
+                "path": ".godot/imported/tavern_v2_wounded.png-6b7f5c5487c040cc9a45fbc44d4e9276-hf1.ctex",
+                "size": 922844,
+                "sha256": "dd909da77eb900e9df338d0d441bfe152f128f8b9c97eb54d0d5373cd18f6164"
+              },
+              {
+                "path": ".godot/imported/traveler_angry.png-86842638c431497c056e6338444c5201-hf1.ctex",
+                "size": 816248,
+                "sha256": "2002464122539b5f05fbd09ca869fd453473603449a84d55a24198243ac4b416"
+              },
+              {
+                "path": ".godot/imported/white_dress_hat.png-7a4b05ab8a29945eca540d8711defdaf-hf1.ctex",
+                "size": 523164,
+                "sha256": "6ed93b78fb08386d5728624fc07220cd2af1f8d890fb910556ce67b537a65d9f"
+              },
+              {
+                "path": ".godot/imported/white_rabbit_hat_uniform.png-1716ea3fc1448dcc752143d259489e21-hf1.ctex",
+                "size": 490598,
+                "sha256": "b5c744102e2d33b8cee97d2fc6c010ba4f88b44181ab5871e03bc2c09333f5de"
+              },
+              {
+                "path": ".godot/imported/wounded.png-053048376b2c777fdccc74c6576e53c7-hf1.ctex",
+                "size": 1044042,
+                "sha256": "9d93eaf9471bf157333f024ba774401816d39d9a3342873d4d577575cce29254"
+              },
+              {
+                "path": "assets/characters/anfa/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "1f25783cdb47ebbeefe8b7d7608f63e3fdd79c0033fa56dab02f28c397040a0f"
+              },
+              {
+                "path": "assets/characters/anfa/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "7fe4ccd3960930534229614054e322b6729d3bdf3ea25e550b8bd13ed78b2de9"
+              },
+              {
+                "path": "assets/characters/baenbarosi/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "92d9c0ebd16304b6e2beee98a0145617c248022050fa6fb0d505b92e64da9f10"
+              },
+              {
+                "path": "assets/characters/baenbarosi/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "14d931bdb586bd5bc089ed12484d3be833fc25ee1ef1b53472b1fada4b66b12b"
+              },
+              {
+                "path": "assets/characters/binmo/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "314b51e3e277e7c65b8988a8d88dc5eb48d928820ac712dd7ac8b59ac68c5189"
+              },
+              {
+                "path": "assets/characters/binmo/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "d4dda24d19dc8138058da871b8ace1930ba5d40338db6c5e7866964aa1f893de"
+              },
+              {
+                "path": "assets/characters/bowenros/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "68a860176bc1c36e4b1af5dd3f1c3c63edc65f3a6901b2f0400194ea6665119e"
+              },
+              {
+                "path": "assets/characters/bowenros/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "adb54c35165c7580c3c375cf33bc1e7652754a6f981c255b2276d8f06abd5a37"
+              },
+              {
+                "path": "assets/characters/boyun_doctor/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "9518809eba6881a109aa99e1f1e025b374f63fb604112bd5855ff6cd861e2813"
+              },
+              {
+                "path": "assets/characters/boyun_doctor/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "0c3dc5938e92bcb9103a53908bf407920a619284e14623fe22e7bcb57af9c60b"
+              },
+              {
+                "path": "assets/characters/digeng/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "91729ea8ad3349374e07c94b36d940d87c1ac22336be7f9c9c8a4c915d0b6df9"
+              },
+              {
+                "path": "assets/characters/digeng/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "8c15bc13db5842d781a81fbf0b5234177cc1b4b011ef069cc30ada8f03c78c1e"
+              },
+              {
+                "path": "assets/characters/duomenke/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "c908d3d881e14f55441cd267dc52bf119c2f3e4cd6739b45bb4978b717416704"
+              },
+              {
+                "path": "assets/characters/duomenke/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "175243dd898b437eb829449f39bde8887bb0caf670a2cd631c8ef387a6f0f58f"
+              },
+              {
+                "path": "assets/characters/eluojin/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "a7b1949786bbddb722ca48011b4f768eb44dafaa065fa4931519b5e1401f38c7"
+              },
+              {
+                "path": "assets/characters/eluojin/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "f17d3051a30669b4eb217428f4ecd6efeac287938699cb7bf0569f3a3a6db76b"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/fur_before_boots.png.import",
+                "size": 209,
+                "sha256": "1272c507995195f6f2cbb857405851e5627af6f526cc93f3d5ba179d98a07057"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/fur_before_boots_questioning.png.import",
+                "size": 221,
+                "sha256": "93555e47fa9f421e582b35ec29712255ad568443bd57406d2888e21cb7bae296"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/snow_fur_bag.png.import",
+                "size": 205,
+                "sha256": "8965233d637ba6fe6baf5aa3f5621ff27e5421f60c438976aafae801681af207"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/snow_fur_braid.png.import",
+                "size": 207,
+                "sha256": "5d76a8afd0f89fd033e075646b4301627590e874b1cc6d54a762a8b96cf3ef54"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/snow_fur_no_hat.png.import",
+                "size": 208,
+                "sha256": "704e24f1b611985d0bca3b5e36d282694684d5697f9ac31bb1a19c9910178bbf"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/snow_fur_outfit.png.import",
+                "size": 208,
+                "sha256": "6ae1d4175731201360ace7550e9e8640f1f732f9a0f43ec631fdb35afd9d643b"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/snow_fur_questioning.png.import",
+                "size": 213,
+                "sha256": "22dd7f77a0cf0831d68016c1d6472c0bb8f82d1b945645858f4e5646ace99bda"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/snow_fur_relaxed.png.import",
+                "size": 209,
+                "sha256": "b9a87f38629167e4e3719330d597d358e6eb894dc54c7e7ff9854ed5c429655a"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/white_dress_hat.png.import",
+                "size": 208,
+                "sha256": "bddffa1bd81a22696854d3cc3a7a3c3b888213bf2dacb46a0f728f8f6cf7f9be"
+              },
+              {
+                "path": "assets/characters/eve_harveyin/portraits/bust/white_rabbit_hat_uniform.png.import",
+                "size": 217,
+                "sha256": "e3a3a88bfa00418d7cc0ddaf68fd72921fafde481652094b95adfb956c6189fd"
+              },
+              {
+                "path": "assets/characters/faen/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "58a873d301d30c5b61efa572629bac866d5f7f42038225b703ef1ddff10f398d"
+              },
+              {
+                "path": "assets/characters/faen/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "7eece69b7a84bfa148791a75fa62f3cfbd39b1bde482204828a2033708e68aa7"
+              },
+              {
+                "path": "assets/characters/famule/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "124b8394f96e8c8e63aed6cc317507be68af25534f5016c724c373893fcfc1ab"
+              },
+              {
+                "path": "assets/characters/famule/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "91ce01759e4ffe3f1fda4b6181f0e3bea50b42f1c823c95371f3e08df4d02605"
+              },
+              {
+                "path": "assets/characters/guluxiduo/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "aad1addda208753adc13d2545ab20ed32d40a9ed2c8563c98946dbc8dc91ef86"
+              },
+              {
+                "path": "assets/characters/guluxiduo/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "7bea0c769ebfa1dbe4e597dbf1680d0d85feecd0a452fe2e9b332a709f02fc0d"
+              },
+              {
+                "path": "assets/characters/guokekai/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "e6378a0be7abfb4c55fb446a5fd5356a83fb7f91be61fd9392b8b26bbe19abab"
+              },
+              {
+                "path": "assets/characters/guokekai/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "ca1216218cb0d05a845f57a17cf60031f66bc5dc5776541392e12f9666a85c32"
+              },
+              {
+                "path": "assets/characters/haruluoba/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "484e50f0d40e80b1d5229868d23407a8bd0bdd8356ef478b014ff25234a128f3"
+              },
+              {
+                "path": "assets/characters/haruluoba/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "760830fab96840762a4255bbf236d7aeb30be6201b637992aa974ffda638d6ef"
+              },
+              {
+                "path": "assets/characters/harveyin/portraits/bust/concerned.png.import",
+                "size": 201,
+                "sha256": "a8d9a1a01b4e217bf80438d30e54648d86e0b3df328245dd15ced74a218192f9"
+              },
+              {
+                "path": "assets/characters/harveyin/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "852cc48b5b74d502b6c021668affe31d647e558f9f6f98d2a48a5aed3b2c7907"
+              },
+              {
+                "path": "assets/characters/harveyin/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "b67edc83ec67d574b98d5ac37f884ef0a1b2c35a30d3ef413f192ce96ae5422d"
+              },
+              {
+                "path": "assets/characters/iftrona/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "1c2eeecf34c26735da756f6104bcc28594ece5ec297c0d7d43d4a51d9394e799"
+              },
+              {
+                "path": "assets/characters/jimiros/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "bd4b6cdf18e578cccc939f728624d666f829ee5bddac2833df9b7327f95bbca5"
+              },
+              {
+                "path": "assets/characters/jimiros/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "89e7e23ba824686f8141991fb771eb03ce33dd2792e58a50a09d9cb6d83dcfd3"
+              },
+              {
+                "path": "assets/characters/jixian/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "fbd964a9e933f6b541217564b9a1427e059aa5f37e1083877956f47dd62b3f55"
+              },
+              {
+                "path": "assets/characters/jixian/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "c29fa22e45cdf2d68d9d73bfa554028c75da8111a90777674e0da02f5673bb17"
+              },
+              {
+                "path": "assets/characters/komino/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "fe6613ea80313b263a8a58768cb0242b924324947727ae5aab50c258a9b178b0"
+              },
+              {
+                "path": "assets/characters/komino/portraits/bust/talk_right.png.import",
+                "size": 203,
+                "sha256": "49865fcaf149eadd0a3946130e6ded832d498c634d0d7af934482bdff4776fb1"
+              },
+              {
+                "path": "assets/characters/komino/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "3a14c293c2b5a3ab6da906ebead6ad2a0bc01d68d981df420ec66703e68c732d"
+              },
+              {
+                "path": "assets/characters/koregefu/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "2ac51392fb702ce566005f8973e6fa40668f07941693871f1e37e115a0f73e40"
+              },
+              {
+                "path": "assets/characters/koregefu/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "fa96be48c4b58493821a739c0b1ef9d36ebc53fe067d9d7b39ff30e06f86a808"
+              },
+              {
+                "path": "assets/characters/linxin/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "2b9b8622233742e0936d7f55810a26b4b2d6e2f2ce5b711f9ee6f6519dbc13f2"
+              },
+              {
+                "path": "assets/characters/linxin/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "e1a337e7427680975ee39dd17f20be20d3a7138dd648590dd60f164c3da6a619"
+              },
+              {
+                "path": "assets/characters/liske/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "b8ff83959e401d7d9504627d4e69d41dae265cbdb081a6fd8038c0463ab9e3ae"
+              },
+              {
+                "path": "assets/characters/liske/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "352b004774278b27538d74b0cec1ef0cc029a1378dc204548e56fc2ce8cbb3a8"
+              },
+              {
+                "path": "assets/characters/lizi/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "9b7c86a4c4de91f6f30c56544dce10c43cf7a33b07369321f6a99ec93036640c"
+              },
+              {
+                "path": "assets/characters/lizi/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "0c3895ccdb56a8fc4043817c11091e1da5d6b6585b736daa8bb49a486ec5f49e"
+              },
+              {
+                "path": "assets/characters/longke_liejin/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "08e8f7c7a3ea5df7f002cfd423564066e92069d67ba1065a49910a48b88e3b0c"
+              },
+              {
+                "path": "assets/characters/longke_liejin/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "c37796b39372ad333dceac0ab438d6d803cea9058800643db0d3b52de2ef688e"
+              },
+              {
+                "path": "assets/characters/luger/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "8d801e670e921e54f67daa6fa88b5177480ee895097416e26be9c495527b8a78"
+              },
+              {
+                "path": "assets/characters/luger/portraits/bust/talk_left.png.import",
+                "size": 202,
+                "sha256": "368fe96f9591b55ac715d3abe47aa284eba6f84e82a7a88cbe2e1d001bbed9b7"
+              },
+              {
+                "path": "assets/characters/luger/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "5751cfdf0b4a16b1ef098e830c392a243b98c84e66a4fdd28ee24d9a6cdd0d0a"
+              },
+              {
+                "path": "assets/characters/luozi/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "c3625d78cda9164fbca59a0cbe587dc6bc9b2a111ddfad1116272769a0806f46"
+              },
+              {
+                "path": "assets/characters/luozi/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "f9e1cdeca71f3a3caf86c3ccd1436c99a7a94d7d7a13568287d389cb9c90c5d0"
+              },
+              {
+                "path": "assets/characters/maoqi/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "006fd62246d4d86564c274e5200e5d913ebd95bfba0d6b46b933c6c9ebb67b93"
+              },
+              {
+                "path": "assets/characters/maoqi/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "f083c6f2eb76a1c20da1382d14fda5a0495c89f6c69e495bce40c0b428357bc6"
+              },
+              {
+                "path": "assets/characters/minxi/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "a9060258a5c4f80ea69ea9d091753e12087f1fb93aff7681e69734fa284db3fe"
+              },
+              {
+                "path": "assets/characters/minxi/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "29062d2c9ca12e23429a5b49185c2d7f7353f4d06ecb83c1b023e6e869302344"
+              },
+              {
+                "path": "assets/characters/mowa/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "5d8623288b88cf5b5b0ebf00fe21e6e17653db6db3e0d62322e7907cb9cd60e9"
+              },
+              {
+                "path": "assets/characters/mowa/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "947415b83ac1bac624b31c91dc39c973eaba561f707b7bb25009d5c76533907e"
+              },
+              {
+                "path": "assets/characters/nanfen/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "caada44feb244e26e598b765da183068f5fb3c7c5d79b6c732e9e4ae9773bd7e"
+              },
+              {
+                "path": "assets/characters/nanfen/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "f4dc809992278537b8e095d9160635a1d4125f89d7eab33eb66716c97b080ce2"
+              },
+              {
+                "path": "assets/characters/old_bandit_leader/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "efd6d2a02a7fc97c18f308b99853e23a270dd32e394757d85eec131922544e04"
+              },
+              {
+                "path": "assets/characters/old_bandit_leader/portraits/bust/tavern_v2.png.import",
+                "size": 202,
+                "sha256": "b30a697f2036ea4bab2ddb15e42ca0e481c437ae880eb55dbbb45e37abb336af"
+              },
+              {
+                "path": "assets/characters/old_bandit_leader/portraits/bust/tavern_v2_wounded.png.import",
+                "size": 209,
+                "sha256": "05c944545e79fe06ce328b140ce4fc94d919ea3a0008842b511a18bcea1d91fa"
+              },
+              {
+                "path": "assets/characters/old_bandit_leader/portraits/bust/wounded.png.import",
+                "size": 200,
+                "sha256": "2c0fb2617e74256fb34416c4ffdd3093868b490ce57a2adf063feea414461f3c"
+              },
+              {
+                "path": "assets/characters/old_bandit_leader/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "75dbdc6f6f7efabd1ef75671affd95ec31de9c780d0cf7e69750b1399e94e5c2"
+              },
+              {
+                "path": "assets/characters/sheryl/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "4c420df0e7a9c977bd2d537d08814b11975b5844ae9b6d9b9f7c951a3c3c56b7"
+              },
+              {
+                "path": "assets/characters/sheryl/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "63c4021c4586f8e4579a25b0b40c1c8478322024fe0c6f045fbe425d07655815"
+              },
+              {
+                "path": "assets/characters/xizqiao/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "6b2022024cdcf99b2017f803c3de9481e527121325167a19ec526ab952775d91"
+              },
+              {
+                "path": "assets/characters/xizqiao/portraits/face/normal.png.import",
+                "size": 198,
+                "sha256": "f2fd4f9a45a3b6882474f905335d2e31e931d41b5789e9bf1d3c629c9e25a492"
+              },
+              {
+                "path": "assets/characters/yefei/portraits/bust/normal.png.import",
+                "size": 198,
+                "sha256": "5c6ef74ae9e49a8fdf5649b5e13666e7decec5a7ef92735bfdec1614e4c1d49d"
+              },
+              {
+                "path": "assets/characters/yefei/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "7f214e54db61fd08de88fc89074fecbb7f4021aa2bee6d9139736d7058223541"
+              },
+              {
+                "path": "assets/characters/yuqie/portraits/bust/bandit_leader_v2.png.import",
+                "size": 208,
+                "sha256": "cffc4a5ceeb73e840bf64f2772a7e332cf64f99954aba5c77c96320b1fd5e677"
+              },
+              {
+                "path": "assets/characters/yuqie/portraits/bust/injured_crutches.png.import",
+                "size": 209,
+                "sha256": "df82ca4ce2b067dd72bab8dda899ebed5a4d38d10d5904c9b28de9543a21b539"
+              },
+              {
+                "path": "assets/characters/yuqie/portraits/bust/normal.png.import",
+                "size": 199,
+                "sha256": "623643f17d82d275d995f4676533282e29846a8b82b9df38c047c20be8e41e30"
+              },
+              {
+                "path": "assets/characters/yuqie/portraits/bust/traveler_angry.png.import",
+                "size": 206,
+                "sha256": "907a83d647c02391560df0d52abb768254116d3248c7276a88e556ea550b277f"
+              },
+              {
+                "path": "assets/characters/yuqie/portraits/face/normal.png.import",
+                "size": 199,
+                "sha256": "0123cb79ccbe21bbe5437f912e5b4fae32f4b4b740626366786c453a2d453775"
+              },
+              {
+                "path": "assets/world/maps/keldral_model_donut.jpg.import",
+                "size": 212,
+                "sha256": "61983389ce68eeb694d9ac2c2077a42674e50f39e6f8624467b0498aa3aa7166"
+              },
+              {
+                "path": "assets/world/maps/keldral_model_egg_section.jpg.import",
+                "size": 218,
+                "sha256": "31f620de04acd9b089dc70470a2665f7e70ec2a0a5f05837d2a2301f61d48432"
+              },
+              {
+                "path": "assets/world/maps/keldral_model_sketch.jpg.import",
+                "size": 213,
+                "sha256": "55238f23dae1bf022bed62b53c3896cb7e65f27e8bb1498a27d730a0a1bba836"
+              },
+              {
+                "path": "assets/world/maps/keldral_region_sketch.jpg.import",
+                "size": 214,
+                "sha256": "0b801eaad26cc1b49fcbfaa55fc72817cb7d328255bfdd9508a7fc35eebeef09"
+              },
+              {
+                "path": "assets/world/maps/keldral_world_map.png.import",
+                "size": 209,
+                "sha256": "d2c6a60de143a8813b4bf5b942eaf501224e1bc8182485ffc067f4e6c3db5398"
+              }
+            ],
+            "unpacked_size": 48356985
+          }
+        }
       }
     },
     "snapshot": {
@@ -10419,6 +12284,6 @@
   "signature": {
     "algorithm": "RSA-SHA256",
     "key_id": "release-2026",
-    "value": "L+a5qq1hWdPOqE9hXvXfL7gACZ5oqRpRR8QN4NyUMGWekakv1YwTgeht+P2zWQXBub3oemeD+Q2Nw0l8Z+NXdPsIo8nDdoQzj7vNSwPCCh4D1KGe8FA0n8YXUH59os2pzMl0FpWQeCa77CX0z5XHOqBQo+HrcuPGtD4kMDdmctBc7ScGFco2mF0sZike7dZlisvKxGYKwvsLIArjZfC1VyL4kXnneIT+9Epwv6DeLT3eMluLxYQgTtkToOQ58UqG6LCFgEJugALgowIdKZLQ6gtp/xsLNbMQW4QlqkuNlChKfqPw7ODvpL71DDJbbPY4z4qeK0cf4fRikc/eIDE1kh8puZvEITIWbdIUw/JRUUzmPTaTWEZCId7gGOcMeVe1Ti57GsKymUxi6qwXxG4HaGQwRm5+H4BH/yyPZogB81p89pTy7hW6lmANi5lzktqGKWy9ib0J9Bdvl9FGbX5XDvUgyYqmqaITnnLubZOVJuzyLoewJjqDgY8QX7jOoEMM"
+    "value": "Cbvnz1trq2CrtfdG5ReDWiP74uCjBenDStancQ2CrpyRsLmoswc0ucXJv983oUZVJh/8iWCXFEWH1tm23WId3fF+43plGQEbqFq2tqKtRosj+se7UcJ6kfsH1X30+3F+OggNGa34Bj+A0yTFcL56i6TtIdjw1/cCFz0B/8Nhrw+1Es0nxRsgW5yWYcW77P0CQMmcYs5XTsHvh+tKux1rbNe2WBBw7x7lGEAfTO+AgyFwRj+3rh8w5M8iBhYBKmA9NmeqKTs2jUHc5IzdJO+kmrk3xJ+dLRr0ndyNblFMyfVwIIIX+1tX1FH1maSaP3g5a01IdNwzjBMeSB418R0lzxEJR6/rT/p7f669D7uZHm76uyYUKFlUBNUPAY1cmAxYOA+6KcT3OaghVW4JAyR8VdkyACaUfla4v2HHq3f8A7clloZrYmxoux9az91tu5iQKQrZHoyyzyW5Varqwzd6JTO9HABXpKKawbSuou8VQaG/NqaWkqwFtxHg3Q3j5k3K"
   }
 }
