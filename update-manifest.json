@@ -3,27 +3,27 @@
   "channels": {
     "stable": {
       "enabled": true,
-      "message": "版本 1.8.4 · 正式版（已接入国内加速镜像，老版本可直接覆盖安装，存档保留）\n\n- 新增 Cloudflare R2 资源加速镜像，大幅改善国内更新清单与章节扩展资源的拉取成功率\n- 修复 Windows 端下载 GitHub 扩展资源时 302 跳转被白名单拦截的问题\n- 资源管理在未获取到在线目录时给出明确提示\n- 补录多处角色配音与双声线旁白，修正说话人显示名\n- Android 改以正式 Release 模式导出，保留原签名证书，支持覆盖安装\n",
-      "version": "1.8.4",
-      "title": "版本 1.8.4 · 正式版",
-      "release_page": "https://github.com/xiaohei502/iftrona-releases/releases/tag/v1.8.4",
+      "message": "版本 1.8.5 · 正式版（已接入国内加速镜像，老版本可直接覆盖安装，存档保留）\n\n- 修复资源管理「清理下载缓存」后未清除残留缓存文件与统计显示未刷新的问题\n- 修复部分含动效/MV 资源的扩展包被白名单拦截或校验受限导致的下载失败问题\n- 优化资源下载与更新进度刷新策略，改善下载期间页面闪烁现象\n- 加固 Android 更新安装拉起逻辑：拉起前校验 APK 完整性并优先使用 FileProvider 安全传递安装包，改善部分机型 `packageInfo is null` 解析失败\n- 补齐第 206 章与第 365–373 章标题共 10 句（20 轨）配音，并同步档案语音解锁状态\n",
+      "version": "1.8.5",
+      "title": "版本 1.8.5 · 正式版",
+      "release_page": "https://github.com/xiaohei502/iftrona-releases/releases/tag/v1.8.5",
       "platforms": {
         "android": {
-          "file_name": "Iftrona_1.8.4_Android.apk",
-          "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_1.8.4_Android.apk",
-          "size": 611882722,
-          "sha256": "9A203EC38BDD0904CD82FC6059777AE8EF43956D903F2F6B67720DD619B7F9FF",
+          "file_name": "Iftrona_1.8.5_Android.apk",
+          "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_1.8.5_Android.apk",
+          "size": 611886006,
+          "sha256": "BC139447AD773CB7F1F73EB3848F383C35282E33EC1F7F1867146B9554B1CACD",
           "mirrors": [
-            "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_1.8.4_Android.apk"
+            "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_1.8.5_Android.apk"
           ]
         },
         "windows": {
-          "file_name": "Iftrona_1.8.4_Windows.zip",
-          "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_1.8.4_Windows.zip",
-          "size": 557101306,
-          "sha256": "715C6A677F83C2B16FB90ECAF873935254A9F92F2D3B4B8F31602505C7295241",
+          "file_name": "Iftrona_1.8.5_Windows.zip",
+          "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_1.8.5_Windows.zip",
+          "size": 556181293,
+          "sha256": "3F7A0AE5DD5817FD933F5070B3D2DCBA3C217B3EE22AA4AC00574535877A4FBA",
           "mirrors": [
-            "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_1.8.4_Windows.zip"
+            "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_1.8.5_Windows.zip"
           ]
         }
       },
@@ -31,8 +31,8 @@
         "android": {
           "kind": "resource_pack_catalog",
           "schema_version": 1,
-          "catalog_id": "res-1.8.4-20261206-android",
-          "version": "1.8.4",
+          "catalog_id": "res-1.8.5-20261214-android",
+          "version": "1.8.5",
           "min_app_version": "1.8",
           "engine_version": "4.7.2",
           "compression": "stored",
@@ -3130,14 +3130,14 @@
             "narrator-206-210": {
               "id": "narrator-206-210",
               "category": "narrator",
-              "file_name": "Iftrona_res_1.8.4_android_narrator-206-210.zip",
-              "size": 23079564,
-              "unpacked_size": 22965290,
-              "entry_count": 480,
-              "sha256": "7feb3a625b1c3ca7e8f2300add896c36bfd90afe5db513771348f14bb6c4af6a",
-              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_res_1.8.4_android_narrator-206-210.zip",
+              "file_name": "Iftrona_res_1.8.5_android_narrator-206-210.zip",
+              "size": 23135114,
+              "unpacked_size": 23020380,
+              "entry_count": 482,
+              "sha256": "076341fdd928459075466e3a509c14c5257c348769d62989ba344376bf518d64",
+              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_res_1.8.5_android_narrator-206-210.zip",
               "mirrors": [
-                "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_res_1.8.4_android_narrator-206-210.zip"
+                "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_res_1.8.5_android_narrator-206-210.zip"
               ]
             },
             "narrator-211-215": {
@@ -3533,40 +3533,40 @@
             "narrator-361-365": {
               "id": "narrator-361-365",
               "category": "narrator",
-              "file_name": "Iftrona_res_1.8.4_android_narrator-361-365.zip",
-              "size": 45374370,
-              "unpacked_size": 45198228,
-              "entry_count": 740,
-              "sha256": "eaa944bc1b3dc2b24ff5f22c19ae4ca5565a5658ed7fd3ef4e18d4985be417af",
-              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_res_1.8.4_android_narrator-361-365.zip",
+              "file_name": "Iftrona_res_1.8.5_android_narrator-361-365.zip",
+              "size": 45403707,
+              "unpacked_size": 45227089,
+              "entry_count": 742,
+              "sha256": "6b8317aa565eb72d9baa411877eae59fa0301e5bb64b3c8260a035755f5e7e78",
+              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_res_1.8.5_android_narrator-361-365.zip",
               "mirrors": [
-                "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_res_1.8.4_android_narrator-361-365.zip"
+                "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_res_1.8.5_android_narrator-361-365.zip"
               ]
             },
             "narrator-366-370": {
               "id": "narrator-366-370",
               "category": "narrator",
-              "file_name": "Iftrona_res_1.8.4_android_narrator-366-370.zip",
-              "size": 35882648,
-              "unpacked_size": 35768314,
-              "entry_count": 480,
-              "sha256": "4bfd97c3f3d160bd0b87a77284294cf38571476070d6db309a4c3aa20da11f02",
-              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_res_1.8.4_android_narrator-366-370.zip",
+              "file_name": "Iftrona_res_1.8.5_android_narrator-366-370.zip",
+              "size": 36031874,
+              "unpacked_size": 35915160,
+              "entry_count": 490,
+              "sha256": "c285b567c95e61e0582011dc0f06041702979b3dda3c9bb92f63ad71a23167d5",
+              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_res_1.8.5_android_narrator-366-370.zip",
               "mirrors": [
-                "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_res_1.8.4_android_narrator-366-370.zip"
+                "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_res_1.8.5_android_narrator-366-370.zip"
               ]
             },
             "narrator-371-373": {
               "id": "narrator-371-373",
               "category": "narrator",
-              "file_name": "Iftrona_res_1.8.4_android_narrator-371-373.zip",
-              "size": 18421684,
-              "unpacked_size": 18359782,
-              "entry_count": 260,
-              "sha256": "a26d0a78c215a275fd458646f8ecc216ad80492d732d9fd2570df03ff4ded8e7",
-              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_res_1.8.4_android_narrator-371-373.zip",
+              "file_name": "Iftrona_res_1.8.5_android_narrator-371-373.zip",
+              "size": 18493458,
+              "unpacked_size": 18430128,
+              "entry_count": 266,
+              "sha256": "8576a2a60ddc4254d6aff41197f3b5f91bbecf4fd403bcec9564b1a40e0cb752",
+              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_res_1.8.5_android_narrator-371-373.zip",
               "mirrors": [
-                "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_res_1.8.4_android_narrator-371-373.zip"
+                "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_res_1.8.5_android_narrator-371-373.zip"
               ]
             },
             "narrator_female-001-005": {
@@ -4105,14 +4105,14 @@
             "narrator_female-206-210": {
               "id": "narrator_female-206-210",
               "category": "narrator_female",
-              "file_name": "Iftrona_res_1.8.4_android_narrator_female-206-210.zip",
-              "size": 21744529,
-              "unpacked_size": 21626895,
-              "entry_count": 480,
-              "sha256": "f34f1d3300b586adb7b7e787c935e4e8d8627dba884e7f10fa2d75055eb20a09",
-              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_res_1.8.4_android_narrator_female-206-210.zip",
+              "file_name": "Iftrona_res_1.8.5_android_narrator_female-206-210.zip",
+              "size": 21801396,
+              "unpacked_size": 21683288,
+              "entry_count": 482,
+              "sha256": "5e697b4d78a4eba7b37d162b0b020851ec35f71bc7470f03eab710885c994bbd",
+              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_res_1.8.5_android_narrator_female-206-210.zip",
               "mirrors": [
-                "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_res_1.8.4_android_narrator_female-206-210.zip"
+                "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_res_1.8.5_android_narrator_female-206-210.zip"
               ]
             },
             "narrator_female-211-215": {
@@ -4508,40 +4508,40 @@
             "narrator_female-361-365": {
               "id": "narrator_female-361-365",
               "category": "narrator_female",
-              "file_name": "Iftrona_res_1.8.4_android_narrator_female-361-365.zip",
-              "size": 42581093,
-              "unpacked_size": 42399771,
-              "entry_count": 740,
-              "sha256": "1c4ef15029e2a56d912bcf4e89d698d3756799923fd9965d1511930457dce1d7",
-              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_res_1.8.4_android_narrator_female-361-365.zip",
+              "file_name": "Iftrona_res_1.8.5_android_narrator_female-361-365.zip",
+              "size": 42611125,
+              "unpacked_size": 42429313,
+              "entry_count": 742,
+              "sha256": "46ae870c0f30f6adeda22b2bd1987775bb3745a61a45ae884d743314d7e1c66d",
+              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_res_1.8.5_android_narrator_female-361-365.zip",
               "mirrors": [
-                "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_res_1.8.4_android_narrator_female-361-365.zip"
+                "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_res_1.8.5_android_narrator_female-361-365.zip"
               ]
             },
             "narrator_female-366-370": {
               "id": "narrator_female-366-370",
               "category": "narrator_female",
-              "file_name": "Iftrona_res_1.8.4_android_narrator_female-366-370.zip",
-              "size": 33615706,
-              "unpacked_size": 33498012,
-              "entry_count": 480,
-              "sha256": "40b4cb049046433f4ccfc1a166b17fe5a68d194c03f5967fc0d016690ae7082d",
-              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_res_1.8.4_android_narrator_female-366-370.zip",
+              "file_name": "Iftrona_res_1.8.5_android_narrator_female-366-370.zip",
+              "size": 33756221,
+              "unpacked_size": 33636077,
+              "entry_count": 490,
+              "sha256": "c70b8d9cb13c18e4b735c9339c92ff6b1c4b99cc9e72b73b276756136bf894d3",
+              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_res_1.8.5_android_narrator_female-366-370.zip",
               "mirrors": [
-                "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_res_1.8.4_android_narrator_female-366-370.zip"
+                "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_res_1.8.5_android_narrator_female-366-370.zip"
               ]
             },
             "narrator_female-371-373": {
               "id": "narrator_female-371-373",
               "category": "narrator_female",
-              "file_name": "Iftrona_res_1.8.4_android_narrator_female-371-373.zip",
-              "size": 17328415,
-              "unpacked_size": 17264693,
-              "entry_count": 260,
-              "sha256": "8c9cafbcf769dad06c31c0bb207036deb5cf49f0cfb048f0962ad9ea4abbad0a",
-              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_res_1.8.4_android_narrator_female-371-373.zip",
+              "file_name": "Iftrona_res_1.8.5_android_narrator_female-371-373.zip",
+              "size": 17403987,
+              "unpacked_size": 17338795,
+              "entry_count": 266,
+              "sha256": "00eb70614edc3638e846055540e2cea48bc50b5396b7902158e7f99317193afb",
+              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_res_1.8.5_android_narrator_female-371-373.zip",
               "mirrors": [
-                "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_res_1.8.4_android_narrator_female-371-373.zip"
+                "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_res_1.8.5_android_narrator_female-371-373.zip"
               ]
             }
           },
@@ -6728,8 +6728,8 @@
         "windows": {
           "kind": "resource_pack_catalog",
           "schema_version": 1,
-          "catalog_id": "res-1.8.4-20261206-windows",
-          "version": "1.8.4",
+          "catalog_id": "res-1.8.5-20261214-windows",
+          "version": "1.8.5",
           "min_app_version": "1.8",
           "engine_version": "4.7.2",
           "compression": "stored",
@@ -9827,14 +9827,14 @@
             "narrator-206-210": {
               "id": "narrator-206-210",
               "category": "narrator",
-              "file_name": "Iftrona_res_1.8.4_windows_narrator-206-210.zip",
-              "size": 23079564,
-              "unpacked_size": 22965290,
-              "entry_count": 480,
-              "sha256": "7feb3a625b1c3ca7e8f2300add896c36bfd90afe5db513771348f14bb6c4af6a",
-              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_res_1.8.4_windows_narrator-206-210.zip",
+              "file_name": "Iftrona_res_1.8.5_windows_narrator-206-210.zip",
+              "size": 23135114,
+              "unpacked_size": 23020380,
+              "entry_count": 482,
+              "sha256": "076341fdd928459075466e3a509c14c5257c348769d62989ba344376bf518d64",
+              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_res_1.8.5_windows_narrator-206-210.zip",
               "mirrors": [
-                "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_res_1.8.4_windows_narrator-206-210.zip"
+                "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_res_1.8.5_windows_narrator-206-210.zip"
               ]
             },
             "narrator-211-215": {
@@ -10230,40 +10230,40 @@
             "narrator-361-365": {
               "id": "narrator-361-365",
               "category": "narrator",
-              "file_name": "Iftrona_res_1.8.4_windows_narrator-361-365.zip",
-              "size": 45374370,
-              "unpacked_size": 45198228,
-              "entry_count": 740,
-              "sha256": "eaa944bc1b3dc2b24ff5f22c19ae4ca5565a5658ed7fd3ef4e18d4985be417af",
-              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_res_1.8.4_windows_narrator-361-365.zip",
+              "file_name": "Iftrona_res_1.8.5_windows_narrator-361-365.zip",
+              "size": 45403707,
+              "unpacked_size": 45227089,
+              "entry_count": 742,
+              "sha256": "6b8317aa565eb72d9baa411877eae59fa0301e5bb64b3c8260a035755f5e7e78",
+              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_res_1.8.5_windows_narrator-361-365.zip",
               "mirrors": [
-                "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_res_1.8.4_windows_narrator-361-365.zip"
+                "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_res_1.8.5_windows_narrator-361-365.zip"
               ]
             },
             "narrator-366-370": {
               "id": "narrator-366-370",
               "category": "narrator",
-              "file_name": "Iftrona_res_1.8.4_windows_narrator-366-370.zip",
-              "size": 35882648,
-              "unpacked_size": 35768314,
-              "entry_count": 480,
-              "sha256": "4bfd97c3f3d160bd0b87a77284294cf38571476070d6db309a4c3aa20da11f02",
-              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_res_1.8.4_windows_narrator-366-370.zip",
+              "file_name": "Iftrona_res_1.8.5_windows_narrator-366-370.zip",
+              "size": 36031874,
+              "unpacked_size": 35915160,
+              "entry_count": 490,
+              "sha256": "c285b567c95e61e0582011dc0f06041702979b3dda3c9bb92f63ad71a23167d5",
+              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_res_1.8.5_windows_narrator-366-370.zip",
               "mirrors": [
-                "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_res_1.8.4_windows_narrator-366-370.zip"
+                "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_res_1.8.5_windows_narrator-366-370.zip"
               ]
             },
             "narrator-371-373": {
               "id": "narrator-371-373",
               "category": "narrator",
-              "file_name": "Iftrona_res_1.8.4_windows_narrator-371-373.zip",
-              "size": 18421684,
-              "unpacked_size": 18359782,
-              "entry_count": 260,
-              "sha256": "a26d0a78c215a275fd458646f8ecc216ad80492d732d9fd2570df03ff4ded8e7",
-              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_res_1.8.4_windows_narrator-371-373.zip",
+              "file_name": "Iftrona_res_1.8.5_windows_narrator-371-373.zip",
+              "size": 18493458,
+              "unpacked_size": 18430128,
+              "entry_count": 266,
+              "sha256": "8576a2a60ddc4254d6aff41197f3b5f91bbecf4fd403bcec9564b1a40e0cb752",
+              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_res_1.8.5_windows_narrator-371-373.zip",
               "mirrors": [
-                "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_res_1.8.4_windows_narrator-371-373.zip"
+                "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_res_1.8.5_windows_narrator-371-373.zip"
               ]
             },
             "narrator_female-001-005": {
@@ -10802,14 +10802,14 @@
             "narrator_female-206-210": {
               "id": "narrator_female-206-210",
               "category": "narrator_female",
-              "file_name": "Iftrona_res_1.8.4_windows_narrator_female-206-210.zip",
-              "size": 21744529,
-              "unpacked_size": 21626895,
-              "entry_count": 480,
-              "sha256": "f34f1d3300b586adb7b7e787c935e4e8d8627dba884e7f10fa2d75055eb20a09",
-              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_res_1.8.4_windows_narrator_female-206-210.zip",
+              "file_name": "Iftrona_res_1.8.5_windows_narrator_female-206-210.zip",
+              "size": 21801396,
+              "unpacked_size": 21683288,
+              "entry_count": 482,
+              "sha256": "5e697b4d78a4eba7b37d162b0b020851ec35f71bc7470f03eab710885c994bbd",
+              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_res_1.8.5_windows_narrator_female-206-210.zip",
               "mirrors": [
-                "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_res_1.8.4_windows_narrator_female-206-210.zip"
+                "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_res_1.8.5_windows_narrator_female-206-210.zip"
               ]
             },
             "narrator_female-211-215": {
@@ -11205,40 +11205,40 @@
             "narrator_female-361-365": {
               "id": "narrator_female-361-365",
               "category": "narrator_female",
-              "file_name": "Iftrona_res_1.8.4_windows_narrator_female-361-365.zip",
-              "size": 42581093,
-              "unpacked_size": 42399771,
-              "entry_count": 740,
-              "sha256": "1c4ef15029e2a56d912bcf4e89d698d3756799923fd9965d1511930457dce1d7",
-              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_res_1.8.4_windows_narrator_female-361-365.zip",
+              "file_name": "Iftrona_res_1.8.5_windows_narrator_female-361-365.zip",
+              "size": 42611125,
+              "unpacked_size": 42429313,
+              "entry_count": 742,
+              "sha256": "46ae870c0f30f6adeda22b2bd1987775bb3745a61a45ae884d743314d7e1c66d",
+              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_res_1.8.5_windows_narrator_female-361-365.zip",
               "mirrors": [
-                "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_res_1.8.4_windows_narrator_female-361-365.zip"
+                "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_res_1.8.5_windows_narrator_female-361-365.zip"
               ]
             },
             "narrator_female-366-370": {
               "id": "narrator_female-366-370",
               "category": "narrator_female",
-              "file_name": "Iftrona_res_1.8.4_windows_narrator_female-366-370.zip",
-              "size": 33615706,
-              "unpacked_size": 33498012,
-              "entry_count": 480,
-              "sha256": "40b4cb049046433f4ccfc1a166b17fe5a68d194c03f5967fc0d016690ae7082d",
-              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_res_1.8.4_windows_narrator_female-366-370.zip",
+              "file_name": "Iftrona_res_1.8.5_windows_narrator_female-366-370.zip",
+              "size": 33756221,
+              "unpacked_size": 33636077,
+              "entry_count": 490,
+              "sha256": "c70b8d9cb13c18e4b735c9339c92ff6b1c4b99cc9e72b73b276756136bf894d3",
+              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_res_1.8.5_windows_narrator_female-366-370.zip",
               "mirrors": [
-                "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_res_1.8.4_windows_narrator_female-366-370.zip"
+                "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_res_1.8.5_windows_narrator_female-366-370.zip"
               ]
             },
             "narrator_female-371-373": {
               "id": "narrator_female-371-373",
               "category": "narrator_female",
-              "file_name": "Iftrona_res_1.8.4_windows_narrator_female-371-373.zip",
-              "size": 17328415,
-              "unpacked_size": 17264693,
-              "entry_count": 260,
-              "sha256": "8c9cafbcf769dad06c31c0bb207036deb5cf49f0cfb048f0962ad9ea4abbad0a",
-              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.4/Iftrona_res_1.8.4_windows_narrator_female-371-373.zip",
+              "file_name": "Iftrona_res_1.8.5_windows_narrator_female-371-373.zip",
+              "size": 17403987,
+              "unpacked_size": 17338795,
+              "entry_count": 266,
+              "sha256": "00eb70614edc3638e846055540e2cea48bc50b5396b7902158e7f99317193afb",
+              "url": "https://github.com/xiaohei502/iftrona-releases/releases/download/v1.8.5/Iftrona_res_1.8.5_windows_narrator_female-371-373.zip",
               "mirrors": [
-                "https://dl.iftrona.dpdns.org/v1.8.4/Iftrona_res_1.8.4_windows_narrator_female-371-373.zip"
+                "https://dl.iftrona.dpdns.org/v1.8.5/Iftrona_res_1.8.5_windows_narrator_female-371-373.zip"
               ]
             }
           },
@@ -13425,11 +13425,11 @@
       }
     }
   },
-  "generated_at": "2026-12-11T18:16:09+01:00",
+  "generated_at": "2026-12-14T19:13:56+01:00",
   "website_url": "https://iftrona.dpdns.org/",
   "signature": {
     "algorithm": "RSA-SHA256",
     "key_id": "release-2026",
-    "value": "SVQpukxjCVIocjbg6SPVwcbjgOEpCgSkdDbN8S1nzl4lnsu5F94iirVMQ0sb6XbIZ5oR7JVvsTPaJcqVHPtmcnEK10iYovu5NAdycKU/5Z506fBENKrsZ800k24l6OjDcn245CHLLhbFm9JBG6DXRTU2wGVEk6bUgWgWk9xOoRKDseBGJILfvVRVZt6M4tLpg7Cng/0DWoHaMaFish5xsHLE47gbfrxTmcHmVWVpHi+GYTqV1ypEGo3tjI7z9/DXK345H7BJUz4oJvH2S/hjj7NBYSaWMLpJbKCIcW+S+PxKyOGZOgcy6Q/b/bGvMVny/qx18TlMPKKjf04iMxcD97GaHD+6m/dVPZ4TiZhfz9HxgOe4Qvxd0hdXyYi155M5jAKs91U4o8NBwwSXmOM58iMP6qCApUrxwOjsNzOhj0VY/wol+IY0ho7hSo7Y4JOhPDfiZHrYLN1E8YUb05RSUWjk7gS7mBBNpmONuizCI2Q3ug2o3kNRghVHNlBn/iM3"
+    "value": "RgsHz4rL+uaudDAr81VBIgeNrgcHAOP4+RDPr31kQAiItpom/29DLIU6GHJsFhcsL4ClzUp/m9Cm+Xbd+oEt/0o1Iop0WsmeD9/mXNk9FOIxR4b4FqWZpRHTMYKN2kAgmEiptA0pSH+54SPythq2ZoV4Ii7RK8zS6Mdv5CDwvoKCHb88v3KbyUAxW3InCRZ0lveWlEHoeZZjzDWk+3xcCCm25r3A/DBRaAfAPEesvJ5713ULjvQF/iRZGSzMgfTUMhvGnz3IaKXo8zSPvhZoqLmShw7vnNrMV0u4YJIS3GhaUzjcFyqbaOaETIpWielPc+hKIlfQjlEm4tObFRXrIhilwetWiSPn2KB3DGkZeIMG7gBDF7ZAp4cVV79WiV9S+ZguwG48tY8r0H99cDWXtBBhNt8lzKk6Ep1OkIwbEPs0DhMpcSWQfuk3oeyH1CBNK/PlzKB2Tuts/X3HknGuSe4DO6GFbpjqWoUuOwvaOYM4OWw8zpxVddgd8UOdWPTB"
   }
 }
